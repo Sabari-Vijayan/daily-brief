@@ -1,0 +1,1406 @@
+{
+  "edition_date": "2026-12-04",
+  "generated_at": "2026-12-04T02:58:33.941735Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261204-033",
+        "s-20261204-062",
+        "s-20261204-058",
+        "s-20261204-056",
+        "s-20261204-055",
+        "s-20261204-052",
+        "s-20261204-051",
+        "s-20261204-042",
+        "s-20261204-040",
+        "s-20261204-039",
+        "s-20261204-035",
+        "s-20261204-032",
+        "s-20261204-024",
+        "s-20261204-020",
+        "s-20261204-016",
+        "s-20261204-012",
+        "s-20261204-010"
+      ]
+    },
+    {
+      "key": "india",
+      "stories": [
+        "s-20261204-048"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261204-071",
+        "s-20261204-070",
+        "s-20261204-065",
+        "s-20261204-061",
+        "s-20261204-060",
+        "s-20261204-057",
+        "s-20261204-053",
+        "s-20261204-049",
+        "s-20261204-044",
+        "s-20261204-037",
+        "s-20261204-036",
+        "s-20261204-030",
+        "s-20261204-028",
+        "s-20261204-027",
+        "s-20261204-022",
+        "s-20261204-021",
+        "s-20261204-017",
+        "s-20261204-014",
+        "s-20261204-008",
+        "s-20261204-007",
+        "s-20261204-006",
+        "s-20261204-001"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261204-068",
+        "s-20261204-064",
+        "s-20261204-059",
+        "s-20261204-038",
+        "s-20261204-029",
+        "s-20261204-013",
+        "s-20261204-011"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261204-067",
+        "s-20261204-063",
+        "s-20261204-054",
+        "s-20261204-050",
+        "s-20261204-046",
+        "s-20261204-045",
+        "s-20261204-041",
+        "s-20261204-034",
+        "s-20261204-031",
+        "s-20261204-026",
+        "s-20261204-025",
+        "s-20261204-019",
+        "s-20261204-018",
+        "s-20261204-009",
+        "s-20261204-004",
+        "s-20261204-003",
+        "s-20261204-002"
+      ]
+    },
+    {
+      "key": "environment",
+      "stories": [
+        "s-20261204-066",
+        "s-20261204-015"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261204-069",
+        "s-20261204-047",
+        "s-20261204-043",
+        "s-20261204-023",
+        "s-20261204-005"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261204-033",
+      "title": "What we know about the Senegal migrant boat tragedy",
+      "category": "world",
+      "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T16:26:47Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o",
+          "title": "What we know about the Senegal migrant boat tragedy",
+          "published_at": "2026-12-03T16:26:47Z"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo",
+          "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+          "published_at": "2026-12-03T13:58:20Z"
+        }
+      ],
+      "importance": 7,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-071",
+      "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
+      "category": "business",
+      "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+      "why_it_matters": null,
+      "published_at": "2026-12-02T15:15:51Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo",
+          "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
+          "published_at": "2026-12-02T15:15:51Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-070",
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "category": "business",
+      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+      "why_it_matters": null,
+      "published_at": "2026-12-02T16:12:07Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
+          "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+          "published_at": "2026-12-02T16:12:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-069",
+      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+      "category": "society",
+      "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
+      "why_it_matters": null,
+      "published_at": "2026-12-02T16:57:18Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo",
+          "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+          "published_at": "2026-12-02T16:57:18Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-068",
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "category": "technology",
+      "summary": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
+      "why_it_matters": null,
+      "published_at": "2026-12-02T17:43:28Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
+          "title": "Canada warns some public websites may go offline after AI cyber threats",
+          "published_at": "2026-12-02T17:43:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-067",
+      "title": "Public inquiry call after toxic waste documentary",
+      "category": "science",
+      "summary": "Petitions to the Welsh government have called for a public inquiry as well as a blood testing regime.",
+      "why_it_matters": null,
+      "published_at": "2026-12-02T20:27:07Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c3j4rq072er7o",
+          "title": "Public inquiry call after toxic waste documentary",
+          "published_at": "2026-12-02T20:27:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-066",
+      "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+      "category": "environment",
+      "summary": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
+      "why_it_matters": null,
+      "published_at": "2026-12-02T21:35:09Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go",
+          "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+          "published_at": "2026-12-02T21:35:09Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-065",
+      "title": "Decision on Rosebank oil field likely to be pushed into next year",
+      "category": "business",
+      "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+      "why_it_matters": null,
+      "published_at": "2026-12-02T22:37:03Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o",
+          "title": "Decision on Rosebank oil field likely to be pushed into next year",
+          "published_at": "2026-12-02T22:37:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-064",
+      "title": "What footage is real and what's fake from the California floods?",
+      "category": "technology",
+      "summary": "AI-generated footage has been circulating online as parts of California experience heavy rain and flooding.",
+      "why_it_matters": null,
+      "published_at": "2026-12-02T23:02:26Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/c63rg757lgpxo",
+          "title": "What footage is real and what's fake from the California floods?",
+          "published_at": "2026-12-02T23:02:26Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-063",
+      "title": "What video is real and what's fake from California storm?",
+      "category": "science",
+      "summary": "As footage of the flooding in southern California spread online, misleading videos have also been shared.",
+      "why_it_matters": null,
+      "published_at": "2026-12-02T23:24:12Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo",
+          "title": "What video is real and what's fake from California storm?",
+          "published_at": "2026-12-02T23:24:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-062",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "category": "world",
+      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "why_it_matters": null,
+      "published_at": "2026-12-02T23:41:16Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o",
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "published_at": "2026-12-02T23:41:16Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-061",
+      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+      "category": "business",
+      "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T00:01:33Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crlyex48927go",
+          "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+          "published_at": "2026-12-03T00:01:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-060",
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "category": "business",
+      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T00:08:05Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do",
+          "title": "'It used to be against my morals': The young defence entrepreneurs",
+          "published_at": "2026-12-03T00:08:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-059",
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "category": "technology",
+      "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T00:31:07Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo",
+          "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+          "published_at": "2026-12-03T00:31:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-058",
+      "title": "Malawi motorists spend days in queues as shortages drive up prices",
+      "category": "world",
+      "summary": "Malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T00:31:39Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o",
+          "title": "Malawi motorists spend days in queues as shortages drive up prices",
+          "published_at": "2026-12-03T00:31:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-057",
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "category": "business",
+      "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T00:52:38Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo",
+          "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+          "published_at": "2026-12-03T00:52:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-056",
+      "title": "Afghans face deportation from US despite fears for their safety",
+      "category": "world",
+      "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T03:32:31Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o",
+          "title": "Afghans face deportation from US despite fears for their safety",
+          "published_at": "2026-12-03T03:32:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-055",
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "category": "world",
+      "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T03:46:06Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo",
+          "title": "Trump condemns decision to strip John Wayne's name from California airport",
+          "published_at": "2026-12-03T03:46:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-054",
+      "title": "Major tree and hedgerow planting drive to begin",
+      "category": "science",
+      "summary": "More than 6,000 trees will be planted as well as a kilometre of new hedgerow and an orchard.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T06:05:09Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmr4ge1zl6w3o",
+          "title": "Major tree and hedgerow planting drive to begin",
+          "published_at": "2026-12-03T06:05:09Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-053",
+      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "category": "business",
+      "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T07:12:58Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
+          "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+          "published_at": "2026-12-03T07:12:58Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-052",
+      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+      "category": "world",
+      "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T07:15:29Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o",
+          "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+          "published_at": "2026-12-03T07:15:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-051",
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "category": "world",
+      "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T09:28:18Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o",
+          "title": "Nepal confirms thousands more deaths from August floods",
+          "published_at": "2026-12-03T09:28:18Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-050",
+      "title": "Record-breaking El Ni\u00f1o pushes global temperatures to new heights",
+      "category": "science",
+      "summary": "This year's El Ni\u00f1o is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T09:49:12Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
+          "title": "Record-breaking El Ni\u00f1o pushes global temperatures to new heights",
+          "published_at": "2026-12-03T09:49:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-049",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "category": "business",
+      "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T10:18:30Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo",
+          "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+          "published_at": "2026-12-03T10:18:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-048",
+      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "category": "india",
+      "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T10:41:17Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o",
+          "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+          "published_at": "2026-12-03T10:41:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-047",
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "category": "society",
+      "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T11:04:20Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo",
+          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "published_at": "2026-12-03T11:04:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-046",
+      "title": "Meet the people working to save NI's coastline from climate change",
+      "category": "science",
+      "summary": "The \u20ac9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T11:26:27Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo",
+          "title": "Meet the people working to save NI's coastline from climate change",
+          "published_at": "2026-12-03T11:26:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-045",
+      "title": "Where to spot Geminid meteor shower in the West",
+      "category": "science",
+      "summary": "This year's Geminid meteor shower will be visible from from Friday and will peak on 14 December.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T12:07:15Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o",
+          "title": "Where to spot Geminid meteor shower in the West",
+          "published_at": "2026-12-03T12:07:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-044",
+      "title": "'Christmas arrives' for Alstom with \u00a31.7bn rail deal",
+      "category": "business",
+      "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T12:36:41Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o",
+          "title": "'Christmas arrives' for Alstom with \u00a31.7bn rail deal",
+          "published_at": "2026-12-03T12:36:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-043",
+      "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+      "category": "society",
+      "summary": "Gen Juan Jos\u00e9 Z\u00fa\u00f1iga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T12:44:57Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro",
+          "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+          "published_at": "2026-12-03T12:44:57Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-042",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "category": "world",
+      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T13:51:18Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro",
+          "title": "Race to form new Israeli governing coalition hit by ultimatum",
+          "published_at": "2026-12-03T13:51:18Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-041",
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "category": "science",
+      "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T13:56:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo",
+          "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+          "published_at": "2026-12-03T13:56:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-040",
+      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+      "category": "world",
+      "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T14:20:47Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo",
+          "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+          "published_at": "2026-12-03T14:20:47Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-039",
+      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "category": "world",
+      "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T14:52:17Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero",
+          "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+          "published_at": "2026-12-03T14:52:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-038",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "category": "technology",
+      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T14:55:41Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "published_at": "2026-12-03T14:55:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-037",
+      "title": "Free Christmas Day lunch for those facing hardship",
+      "category": "business",
+      "summary": "Little Marrakesh is arranging a free takeaway meal on Christmas Day.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T15:07:38Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c68083x9240ko",
+          "title": "Free Christmas Day lunch for those facing hardship",
+          "published_at": "2026-12-03T15:07:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-036",
+      "title": "The Briefing Room",
+      "category": "business",
+      "summary": "David Aaronovitch looks at what's wrong with the UK's rental sector.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T15:17:00Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/sounds/play/m0034z78",
+          "title": "The Briefing Room",
+          "published_at": "2026-12-03T15:17:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-035",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "category": "world",
+      "summary": "Defenders of the Nobel Peace Prize believe J\u00f8rgen Watne Frydnes's departure could call into question the committee's independence.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T15:17:53Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
+          "title": "Norway ousts Nobel Peace Prize chair in rare move",
+          "published_at": "2026-12-03T15:17:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-034",
+      "title": "The project mapping out NI's coastlines for future generations",
+      "category": "science",
+      "summary": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T15:32:30Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo",
+          "title": "The project mapping out NI's coastlines for future generations",
+          "published_at": "2026-12-03T15:32:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-032",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "category": "world",
+      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T16:46:35Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo",
+          "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+          "published_at": "2026-12-03T16:46:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-031",
+      "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
+      "category": "science",
+      "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T17:14:10Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo",
+          "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
+          "published_at": "2026-12-03T17:14:10Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-030",
+      "title": "Watch: Key moments from Jensen Huang\u2019s first public US Senate hearing",
+      "category": "business",
+      "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T17:17:29Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o",
+          "title": "Watch: Key moments from Jensen Huang\u2019s first public US Senate hearing",
+          "published_at": "2026-12-03T17:17:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-029",
+      "title": "What is the threat to online security and how worried should we be?",
+      "category": "technology",
+      "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T17:33:59Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o",
+          "title": "What is the threat to online security and how worried should we be?",
+          "published_at": "2026-12-03T17:33:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-028",
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "category": "business",
+      "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T17:49:22Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o",
+          "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+          "published_at": "2026-12-03T17:49:22Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-027",
+      "title": "'There's nothing tangible in this Budget - it's performative empathy'",
+      "category": "business",
+      "summary": "Scots on a range of incomes react to the Scottish Budget and how it will affect them",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T18:00:36Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o",
+          "title": "'There's nothing tangible in this Budget - it's performative empathy'",
+          "published_at": "2026-12-03T18:00:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-026",
+      "title": "How El Ni\u00f1o is impacting global weather",
+      "category": "science",
+      "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T18:02:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/crz6qygx4n65o",
+          "title": "How El Ni\u00f1o is impacting global weather",
+          "published_at": "2026-12-03T18:02:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-025",
+      "title": "Unusual yellow warning for fog could cause longer journey times",
+      "category": "science",
+      "summary": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T18:34:15Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o",
+          "title": "Unusual yellow warning for fog could cause longer journey times",
+          "published_at": "2026-12-03T18:34:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-024",
+      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+      "category": "world",
+      "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T18:48:17Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo",
+          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "published_at": "2026-12-03T18:48:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-023",
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "category": "society",
+      "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T18:50:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o",
+          "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+          "published_at": "2026-12-03T18:50:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-022",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "category": "business",
+      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T18:53:03Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o",
+          "title": "China seeks to regulate relationships between humans and robots",
+          "published_at": "2026-12-03T18:53:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-021",
+      "title": "Scottish Budget 2027-28: What could you be paying in tax?",
+      "category": "business",
+      "summary": "A guide to how your tax bill will affected by the latest Scottish government budget.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T19:07:34Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw9876neegg6o",
+          "title": "Scottish Budget 2027-28: What could you be paying in tax?",
+          "published_at": "2026-12-03T19:07:34Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-020",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "category": "world",
+      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T19:10:57Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+          "published_at": "2026-12-03T19:10:57Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-019",
+      "title": "Watch: World's largest wildlife crossing opens in California",
+      "category": "science",
+      "summary": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T20:03:29Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go",
+          "title": "Watch: World's largest wildlife crossing opens in California",
+          "published_at": "2026-12-03T20:03:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-018",
+      "title": "BBC Inside Science",
+      "category": "science",
+      "summary": "Europe\u2019s Gaia space telescope delivers the greatest map of the milky way ever made.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T21:00:00Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978p",
+          "title": "BBC Inside Science",
+          "published_at": "2026-12-03T21:00:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-017",
+      "title": "Licence fee decision will be made with cost of living in mind, PM says",
+      "category": "business",
+      "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T21:29:18Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo",
+          "title": "Licence fee decision will be made with cost of living in mind, PM says",
+          "published_at": "2026-12-03T21:29:18Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-016",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "category": "world",
+      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T22:21:29Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "published_at": "2026-12-03T22:21:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-015",
+      "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+      "category": "environment",
+      "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T22:41:31Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro",
+          "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+          "published_at": "2026-12-03T22:41:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-014",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "category": "business",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T22:51:27Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo",
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "published_at": "2026-12-03T22:51:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-013",
+      "title": "What we learned from Jensen Huang's tense Senate hearing",
+      "category": "technology",
+      "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T22:57:43Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o",
+          "title": "What we learned from Jensen Huang's tense Senate hearing",
+          "published_at": "2026-12-03T22:57:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-012",
+      "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+      "category": "world",
+      "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T22:59:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o",
+          "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+          "published_at": "2026-12-03T22:59:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-011",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "category": "technology",
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T23:02:31Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "published_at": "2026-12-03T23:02:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-010",
+      "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+      "category": "world",
+      "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
+      "why_it_matters": null,
+      "published_at": "2026-12-03T23:15:32Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo",
+          "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
+          "published_at": "2026-12-03T23:15:32Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-009",
+      "title": "How raising cows taught city kids about their food",
+      "category": "science",
+      "summary": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T00:00:08Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno",
+          "title": "How raising cows taught city kids about their food",
+          "published_at": "2026-12-04T00:00:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-008",
+      "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+      "category": "business",
+      "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T00:09:49Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o",
+          "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+          "published_at": "2026-12-04T00:09:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-007",
+      "title": "Why people see totally different social media comments",
+      "category": "business",
+      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T00:14:54Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo",
+          "title": "Why people see totally different social media comments",
+          "published_at": "2026-12-04T00:14:54Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-006",
+      "title": "New York City to ban fast e-bikes after fatal crashes",
+      "category": "business",
+      "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T00:19:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o",
+          "title": "New York City to ban fast e-bikes after fatal crashes",
+          "published_at": "2026-12-04T00:19:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-005",
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "category": "society",
+      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T00:22:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo",
+          "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+          "published_at": "2026-12-04T00:22:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-004",
+      "title": "How 2026 became one of the most extraordinary weather years on record",
+      "category": "science",
+      "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T00:56:00Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o",
+          "title": "How 2026 became one of the most extraordinary weather years on record",
+          "published_at": "2026-12-04T00:56:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-003",
+      "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+      "category": "science",
+      "summary": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T01:41:14Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o",
+          "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+          "published_at": "2026-12-04T01:41:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-002",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "category": "science",
+      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T01:41:18Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo",
+          "title": "Carney abandons 2030 climate target as his major projects bill advances",
+          "published_at": "2026-12-04T01:41:18Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-001",
+      "title": "Number of billionaires hits record high, banking giant says",
+      "category": "business",
+      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T01:51:56Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
+          "title": "Number of billionaires hits record high, banking giant says",
+          "published_at": "2026-12-04T01:51:56Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 72,
+    "stories_out": 71,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
