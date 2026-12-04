@@ -1,118 +1,118 @@
 {
   "edition_date": "2026-12-04",
-  "generated_at": "2026-12-04T02:58:33.941735Z",
+  "generated_at": "2026-12-04T05:34:26.351643Z",
   "model": null,
   "sections": [
     {
       "key": "world",
       "stories": [
-        "s-20261204-033",
-        "s-20261204-062",
+        "s-20261204-037",
+        "s-20261204-065",
+        "s-20261204-061",
+        "s-20261204-059",
         "s-20261204-058",
-        "s-20261204-056",
         "s-20261204-055",
-        "s-20261204-052",
-        "s-20261204-051",
-        "s-20261204-042",
-        "s-20261204-040",
+        "s-20261204-054",
+        "s-20261204-046",
+        "s-20261204-044",
+        "s-20261204-043",
         "s-20261204-039",
-        "s-20261204-035",
-        "s-20261204-032",
+        "s-20261204-036",
+        "s-20261204-028",
         "s-20261204-024",
         "s-20261204-020",
         "s-20261204-016",
-        "s-20261204-012",
-        "s-20261204-010"
+        "s-20261204-014",
+        "s-20261204-005",
+        "s-20261204-004",
+        "s-20261204-002"
       ]
     },
     {
       "key": "india",
       "stories": [
-        "s-20261204-048"
+        "s-20261204-051"
       ]
     },
     {
       "key": "business",
       "stories": [
-        "s-20261204-071",
-        "s-20261204-070",
-        "s-20261204-065",
-        "s-20261204-061",
+        "s-20261204-068",
+        "s-20261204-064",
+        "s-20261204-063",
         "s-20261204-060",
-        "s-20261204-057",
-        "s-20261204-053",
-        "s-20261204-049",
-        "s-20261204-044",
-        "s-20261204-037",
-        "s-20261204-036",
-        "s-20261204-030",
-        "s-20261204-028",
-        "s-20261204-027",
-        "s-20261204-022",
+        "s-20261204-056",
+        "s-20261204-052",
+        "s-20261204-048",
+        "s-20261204-041",
+        "s-20261204-040",
+        "s-20261204-034",
+        "s-20261204-032",
+        "s-20261204-031",
+        "s-20261204-026",
+        "s-20261204-025",
         "s-20261204-021",
-        "s-20261204-017",
-        "s-20261204-014",
-        "s-20261204-008",
-        "s-20261204-007",
-        "s-20261204-006",
-        "s-20261204-001"
+        "s-20261204-018",
+        "s-20261204-012",
+        "s-20261204-011",
+        "s-20261204-010",
+        "s-20261204-006"
       ]
     },
     {
       "key": "technology",
       "stories": [
-        "s-20261204-068",
-        "s-20261204-064",
-        "s-20261204-059",
-        "s-20261204-038",
-        "s-20261204-029",
-        "s-20261204-013",
-        "s-20261204-011"
+        "s-20261204-071",
+        "s-20261204-067",
+        "s-20261204-062",
+        "s-20261204-042",
+        "s-20261204-033",
+        "s-20261204-017",
+        "s-20261204-015",
+        "s-20261204-003"
       ]
     },
     {
       "key": "science",
       "stories": [
-        "s-20261204-067",
-        "s-20261204-063",
-        "s-20261204-054",
+        "s-20261204-070",
+        "s-20261204-066",
+        "s-20261204-057",
+        "s-20261204-053",
         "s-20261204-050",
-        "s-20261204-046",
+        "s-20261204-049",
         "s-20261204-045",
-        "s-20261204-041",
-        "s-20261204-034",
-        "s-20261204-031",
-        "s-20261204-026",
-        "s-20261204-025",
-        "s-20261204-019",
-        "s-20261204-018",
+        "s-20261204-038",
+        "s-20261204-035",
+        "s-20261204-030",
+        "s-20261204-029",
+        "s-20261204-023",
+        "s-20261204-022",
+        "s-20261204-013",
         "s-20261204-009",
-        "s-20261204-004",
-        "s-20261204-003",
-        "s-20261204-002"
+        "s-20261204-008",
+        "s-20261204-007"
       ]
     },
     {
       "key": "environment",
       "stories": [
-        "s-20261204-066",
-        "s-20261204-015"
+        "s-20261204-069",
+        "s-20261204-019"
       ]
     },
     {
       "key": "society",
       "stories": [
-        "s-20261204-069",
         "s-20261204-047",
-        "s-20261204-043",
-        "s-20261204-023",
-        "s-20261204-005"
+        "s-20261204-027",
+        "s-20261204-001"
       ]
     }
   ],
   "stories": [
     {
-      "id": "s-20261204-033",
+      "id": "s-20261204-037",
       "title": "What we know about the Senegal migrant boat tragedy",
       "category": "world",
       "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
@@ -137,60 +137,6 @@
     },
     {
       "id": "s-20261204-071",
-      "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
-      "category": "business",
-      "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
-      "why_it_matters": null,
-      "published_at": "2026-12-02T15:15:51Z",
-      "sources": [
-        {
-          "name": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo",
-          "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
-          "published_at": "2026-12-02T15:15:51Z"
-        }
-      ],
-      "importance": 6,
-      "summary_mode": "extractive"
-    },
-    {
-      "id": "s-20261204-070",
-      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-      "category": "business",
-      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
-      "why_it_matters": null,
-      "published_at": "2026-12-02T16:12:07Z",
-      "sources": [
-        {
-          "name": "BBC Business",
-          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
-          "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-          "published_at": "2026-12-02T16:12:07Z"
-        }
-      ],
-      "importance": 6,
-      "summary_mode": "extractive"
-    },
-    {
-      "id": "s-20261204-069",
-      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-      "category": "society",
-      "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
-      "why_it_matters": null,
-      "published_at": "2026-12-02T16:57:18Z",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo",
-          "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-          "published_at": "2026-12-02T16:57:18Z"
-        }
-      ],
-      "importance": 6,
-      "summary_mode": "extractive"
-    },
-    {
-      "id": "s-20261204-068",
       "title": "Canada warns some public websites may go offline after AI cyber threats",
       "category": "technology",
       "summary": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
@@ -208,7 +154,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-067",
+      "id": "s-20261204-070",
       "title": "Public inquiry call after toxic waste documentary",
       "category": "science",
       "summary": "Petitions to the Welsh government have called for a public inquiry as well as a blood testing regime.",
@@ -226,7 +172,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-066",
+      "id": "s-20261204-069",
       "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
       "category": "environment",
       "summary": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
@@ -244,7 +190,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-065",
+      "id": "s-20261204-068",
       "title": "Decision on Rosebank oil field likely to be pushed into next year",
       "category": "business",
       "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
@@ -262,7 +208,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-064",
+      "id": "s-20261204-067",
       "title": "What footage is real and what's fake from the California floods?",
       "category": "technology",
       "summary": "AI-generated footage has been circulating online as parts of California experience heavy rain and flooding.",
@@ -280,7 +226,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-063",
+      "id": "s-20261204-066",
       "title": "What video is real and what's fake from California storm?",
       "category": "science",
       "summary": "As footage of the flooding in southern California spread online, misleading videos have also been shared.",
@@ -298,7 +244,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-062",
+      "id": "s-20261204-065",
       "title": "Rubio warns Ukraine war risks spreading into other countries",
       "category": "world",
       "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
@@ -316,7 +262,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-061",
+      "id": "s-20261204-064",
       "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
       "category": "business",
       "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
@@ -334,7 +280,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-060",
+      "id": "s-20261204-063",
       "title": "'It used to be against my morals': The young defence entrepreneurs",
       "category": "business",
       "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
@@ -352,7 +298,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-059",
+      "id": "s-20261204-062",
       "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
       "category": "technology",
       "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
@@ -370,7 +316,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-058",
+      "id": "s-20261204-061",
       "title": "Malawi motorists spend days in queues as shortages drive up prices",
       "category": "world",
       "summary": "Malawi has experienced recurring fuel shortages for more than a decade, many linked to its insufficient foreign currency.",
@@ -388,7 +334,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-057",
+      "id": "s-20261204-060",
       "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
       "category": "business",
       "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
@@ -406,7 +352,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-056",
+      "id": "s-20261204-059",
       "title": "Afghans face deportation from US despite fears for their safety",
       "category": "world",
       "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
@@ -424,7 +370,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-055",
+      "id": "s-20261204-058",
       "title": "Trump condemns decision to strip John Wayne's name from California airport",
       "category": "world",
       "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
@@ -442,7 +388,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-054",
+      "id": "s-20261204-057",
       "title": "Major tree and hedgerow planting drive to begin",
       "category": "science",
       "summary": "More than 6,000 trees will be planted as well as a kilometre of new hedgerow and an orchard.",
@@ -460,7 +406,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-053",
+      "id": "s-20261204-056",
       "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
       "category": "business",
       "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
@@ -478,7 +424,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-052",
+      "id": "s-20261204-055",
       "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
       "category": "world",
       "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
@@ -496,7 +442,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-051",
+      "id": "s-20261204-054",
       "title": "Nepal confirms thousands more deaths from August floods",
       "category": "world",
       "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
@@ -514,7 +460,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-050",
+      "id": "s-20261204-053",
       "title": "Record-breaking El Ni\u00f1o pushes global temperatures to new heights",
       "category": "science",
       "summary": "This year's El Ni\u00f1o is the strongest since records began in 1950, the UN's weather and climate agency says.",
@@ -532,7 +478,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-049",
+      "id": "s-20261204-052",
       "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
       "category": "business",
       "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
@@ -550,7 +496,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-048",
+      "id": "s-20261204-051",
       "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
       "category": "india",
       "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
@@ -568,25 +514,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-047",
-      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-      "category": "society",
-      "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-      "why_it_matters": null,
-      "published_at": "2026-12-03T11:04:20Z",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo",
-          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-          "published_at": "2026-12-03T11:04:20Z"
-        }
-      ],
-      "importance": 6,
-      "summary_mode": "extractive"
-    },
-    {
-      "id": "s-20261204-046",
+      "id": "s-20261204-050",
       "title": "Meet the people working to save NI's coastline from climate change",
       "category": "science",
       "summary": "The \u20ac9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
@@ -604,7 +532,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-045",
+      "id": "s-20261204-049",
       "title": "Where to spot Geminid meteor shower in the West",
       "category": "science",
       "summary": "This year's Geminid meteor shower will be visible from from Friday and will peak on 14 December.",
@@ -622,7 +550,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-044",
+      "id": "s-20261204-048",
       "title": "'Christmas arrives' for Alstom with \u00a31.7bn rail deal",
       "category": "business",
       "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
@@ -640,7 +568,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-043",
+      "id": "s-20261204-047",
       "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
       "category": "society",
       "summary": "Gen Juan Jos\u00e9 Z\u00fa\u00f1iga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024.",
@@ -658,7 +586,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-042",
+      "id": "s-20261204-046",
       "title": "Race to form new Israeli governing coalition hit by ultimatum",
       "category": "world",
       "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
@@ -676,7 +604,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-041",
+      "id": "s-20261204-045",
       "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
       "category": "science",
       "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
@@ -694,7 +622,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-040",
+      "id": "s-20261204-044",
       "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
       "category": "world",
       "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
@@ -712,7 +640,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-039",
+      "id": "s-20261204-043",
       "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
       "category": "world",
       "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
@@ -730,7 +658,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-038",
+      "id": "s-20261204-042",
       "title": "Tech companies issue urgent call for advanced security over AI threat",
       "category": "technology",
       "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
@@ -748,7 +676,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-037",
+      "id": "s-20261204-041",
       "title": "Free Christmas Day lunch for those facing hardship",
       "category": "business",
       "summary": "Little Marrakesh is arranging a free takeaway meal on Christmas Day.",
@@ -766,7 +694,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-036",
+      "id": "s-20261204-040",
       "title": "The Briefing Room",
       "category": "business",
       "summary": "David Aaronovitch looks at what's wrong with the UK's rental sector.",
@@ -784,7 +712,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-035",
+      "id": "s-20261204-039",
       "title": "Norway ousts Nobel Peace Prize chair in rare move",
       "category": "world",
       "summary": "Defenders of the Nobel Peace Prize believe J\u00f8rgen Watne Frydnes's departure could call into question the committee's independence.",
@@ -802,7 +730,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-034",
+      "id": "s-20261204-038",
       "title": "The project mapping out NI's coastlines for future generations",
       "category": "science",
       "summary": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
@@ -820,7 +748,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-032",
+      "id": "s-20261204-036",
       "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
       "category": "world",
       "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
@@ -838,7 +766,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-031",
+      "id": "s-20261204-035",
       "title": "Farmers could be 'legally exposed' unless water pollution rules approved",
       "category": "science",
       "summary": "Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.",
@@ -856,7 +784,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-030",
+      "id": "s-20261204-034",
       "title": "Watch: Key moments from Jensen Huang\u2019s first public US Senate hearing",
       "category": "business",
       "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
@@ -874,7 +802,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-029",
+      "id": "s-20261204-033",
       "title": "What is the threat to online security and how worried should we be?",
       "category": "technology",
       "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
@@ -892,7 +820,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-028",
+      "id": "s-20261204-032",
       "title": "Electricity grid operator boss resigns as government backs fresh leadership",
       "category": "business",
       "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
@@ -910,7 +838,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-027",
+      "id": "s-20261204-031",
       "title": "'There's nothing tangible in this Budget - it's performative empathy'",
       "category": "business",
       "summary": "Scots on a range of incomes react to the Scottish Budget and how it will affect them",
@@ -928,7 +856,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-026",
+      "id": "s-20261204-030",
       "title": "How El Ni\u00f1o is impacting global weather",
       "category": "science",
       "summary": "The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.",
@@ -946,7 +874,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-025",
+      "id": "s-20261204-029",
       "title": "Unusual yellow warning for fog could cause longer journey times",
       "category": "science",
       "summary": "The weather warning covers most of the central belt and is expected to last until 06:00 on Friday.",
@@ -964,7 +892,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-024",
+      "id": "s-20261204-028",
       "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
       "category": "world",
       "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
@@ -982,7 +910,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-023",
+      "id": "s-20261204-027",
       "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
       "category": "society",
       "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
@@ -1000,7 +928,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-022",
+      "id": "s-20261204-026",
       "title": "China seeks to regulate relationships between humans and robots",
       "category": "business",
       "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
@@ -1018,7 +946,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-021",
+      "id": "s-20261204-025",
       "title": "Scottish Budget 2027-28: What could you be paying in tax?",
       "category": "business",
       "summary": "A guide to how your tax bill will affected by the latest Scottish government budget.",
@@ -1036,7 +964,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-020",
+      "id": "s-20261204-024",
       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
       "category": "world",
       "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
@@ -1054,7 +982,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-019",
+      "id": "s-20261204-023",
       "title": "Watch: World's largest wildlife crossing opens in California",
       "category": "science",
       "summary": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
@@ -1072,7 +1000,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-018",
+      "id": "s-20261204-022",
       "title": "BBC Inside Science",
       "category": "science",
       "summary": "Europe\u2019s Gaia space telescope delivers the greatest map of the milky way ever made.",
@@ -1081,7 +1009,7 @@
       "sources": [
         {
           "name": "BBC Science",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct978p",
+          "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
           "title": "BBC Inside Science",
           "published_at": "2026-12-03T21:00:00Z"
         }
@@ -1090,7 +1018,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-017",
+      "id": "s-20261204-021",
       "title": "Licence fee decision will be made with cost of living in mind, PM says",
       "category": "business",
       "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
@@ -1108,7 +1036,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-016",
+      "id": "s-20261204-020",
       "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "category": "world",
       "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
@@ -1126,7 +1054,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-015",
+      "id": "s-20261204-019",
       "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
       "category": "environment",
       "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
@@ -1144,7 +1072,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-014",
+      "id": "s-20261204-018",
       "title": "The biggest revelations of Jensen Huang's week in Washington",
       "category": "business",
       "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
@@ -1162,7 +1090,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-013",
+      "id": "s-20261204-017",
       "title": "What we learned from Jensen Huang's tense Senate hearing",
       "category": "technology",
       "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
@@ -1180,7 +1108,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-012",
+      "id": "s-20261204-016",
       "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
       "category": "world",
       "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
@@ -1198,7 +1126,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-011",
+      "id": "s-20261204-015",
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
       "category": "technology",
       "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
@@ -1216,7 +1144,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-010",
+      "id": "s-20261204-014",
       "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
       "category": "world",
       "summary": "Matt Handbury admitted he said Tame was \"looking to be raped again\" because of the way she was dressed.",
@@ -1234,7 +1162,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-009",
+      "id": "s-20261204-013",
       "title": "How raising cows taught city kids about their food",
       "category": "science",
       "summary": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
@@ -1252,7 +1180,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-008",
+      "id": "s-20261204-012",
       "title": "Three pairs of scissors? How to win at Secret Santa gifting",
       "category": "business",
       "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
@@ -1270,7 +1198,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-007",
+      "id": "s-20261204-011",
       "title": "Why people see totally different social media comments",
       "category": "business",
       "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
@@ -1288,7 +1216,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-006",
+      "id": "s-20261204-010",
       "title": "New York City to ban fast e-bikes after fatal crashes",
       "category": "business",
       "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
@@ -1306,25 +1234,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-005",
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-      "category": "society",
-      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-      "why_it_matters": null,
-      "published_at": "2026-12-04T00:22:08Z",
-      "sources": [
-        {
-          "name": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo",
-          "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-          "published_at": "2026-12-04T00:22:08Z"
-        }
-      ],
-      "importance": 6,
-      "summary_mode": "extractive"
-    },
-    {
-      "id": "s-20261204-004",
+      "id": "s-20261204-009",
       "title": "How 2026 became one of the most extraordinary weather years on record",
       "category": "science",
       "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
@@ -1342,7 +1252,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-003",
+      "id": "s-20261204-008",
       "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
       "category": "science",
       "summary": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
@@ -1360,7 +1270,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-002",
+      "id": "s-20261204-007",
       "title": "Carney abandons 2030 climate target as his major projects bill advances",
       "category": "science",
       "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
@@ -1378,7 +1288,7 @@
       "summary_mode": "extractive"
     },
     {
-      "id": "s-20261204-001",
+      "id": "s-20261204-006",
       "title": "Number of billionaires hits record high, banking giant says",
       "category": "business",
       "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
@@ -1390,6 +1300,96 @@
           "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
           "title": "Number of billionaires hits record high, banking giant says",
           "published_at": "2026-12-04T01:51:56Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-005",
+      "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+      "category": "world",
+      "summary": "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T03:39:36Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+          "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+          "published_at": "2026-12-04T03:39:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-004",
+      "title": "Exiled opposition leader Edmundo Gonz\u00e1lez returns to Venezuela",
+      "category": "world",
+      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicol\u00e1s Maduro.",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T04:22:31Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+          "title": "Exiled opposition leader Edmundo Gonz\u00e1lez returns to Venezuela",
+          "published_at": "2026-12-04T04:22:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-003",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "category": "technology",
+      "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T04:33:50Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "published_at": "2026-12-04T04:33:50Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-002",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "category": "world",
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T04:38:48Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro",
+          "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+          "published_at": "2026-12-04T04:38:48Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261204-001",
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "category": "society",
+      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+      "why_it_matters": null,
+      "published_at": "2026-12-04T05:10:30Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo",
+          "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+          "published_at": "2026-12-04T05:10:30Z"
         }
       ],
       "importance": 6,
