@@ -1,0 +1,977 @@
+{
+  "edition_date": "2026-12-07",
+  "generated_at": "2026-12-07T03:49:25.883402Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261207-049",
+        "s-20261207-048",
+        "s-20261207-047",
+        "s-20261207-046",
+        "s-20261207-044",
+        "s-20261207-042",
+        "s-20261207-041",
+        "s-20261207-036",
+        "s-20261207-035",
+        "s-20261207-029",
+        "s-20261207-026",
+        "s-20261207-024",
+        "s-20261207-022",
+        "s-20261207-018",
+        "s-20261207-016",
+        "s-20261207-015",
+        "s-20261207-011",
+        "s-20261207-010",
+        "s-20261207-009",
+        "s-20261207-005",
+        "s-20261207-004",
+        "s-20261207-003",
+        "s-20261207-002"
+      ]
+    },
+    {
+      "key": "india",
+      "stories": [
+        "s-20261207-006"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261207-040",
+        "s-20261207-038",
+        "s-20261207-031",
+        "s-20261207-025",
+        "s-20261207-023",
+        "s-20261207-013",
+        "s-20261207-008",
+        "s-20261207-007",
+        "s-20261207-001"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261207-045",
+        "s-20261207-043",
+        "s-20261207-039",
+        "s-20261207-037",
+        "s-20261207-027",
+        "s-20261207-019"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261207-034",
+        "s-20261207-033",
+        "s-20261207-032",
+        "s-20261207-030",
+        "s-20261207-028",
+        "s-20261207-020"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261207-021",
+        "s-20261207-017",
+        "s-20261207-014",
+        "s-20261207-012"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261207-049",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "category": "world",
+      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-05T15:55:50Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
+          "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+          "published_at": "2026-12-05T15:55:50Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-048",
+      "title": "Trump renames California forest after film star John Wayne",
+      "category": "world",
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "why_it_matters": null,
+      "published_at": "2026-12-05T16:59:38Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
+          "title": "Trump renames California forest after film star John Wayne",
+          "published_at": "2026-12-05T16:59:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-047",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "category": "world",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "why_it_matters": null,
+      "published_at": "2026-12-05T18:55:01Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o",
+          "title": "Hezbollah says it is launching political campaign to defend its existence",
+          "published_at": "2026-12-05T18:55:01Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-046",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "category": "world",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-05T19:04:15Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "published_at": "2026-12-05T19:04:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-045",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "category": "technology",
+      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "why_it_matters": null,
+      "published_at": "2026-12-05T20:16:36Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+          "title": "Greece tax site temporarily taken offline over cyber-attack",
+          "published_at": "2026-12-05T20:16:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-044",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "category": "world",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "why_it_matters": null,
+      "published_at": "2026-12-05T20:46:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+          "published_at": "2026-12-05T20:46:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-043",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "category": "technology",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "why_it_matters": null,
+      "published_at": "2026-12-05T20:56:26Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo",
+          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+          "published_at": "2026-12-05T20:56:26Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-042",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "category": "world",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "why_it_matters": null,
+      "published_at": "2026-12-05T21:48:29Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "published_at": "2026-12-05T21:48:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-041",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "category": "world",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "why_it_matters": null,
+      "published_at": "2026-12-05T22:59:01Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o",
+          "title": "Watch: What we know about attack on Pakistan mine",
+          "published_at": "2026-12-05T22:59:01Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-040",
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "category": "business",
+      "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs \u00a3485.36.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T00:04:01Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo",
+          "title": "People going without heating due to 'diabolical' price of oil",
+          "published_at": "2026-12-06T00:04:01Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-039",
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "category": "technology",
+      "summary": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T00:28:18Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+          "title": "I let an AI agent organise my life and it became weirdly protective of me",
+          "published_at": "2026-12-06T00:28:18Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-038",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "category": "business",
+      "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T00:57:49Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo",
+          "title": "Do you need a back-up bank account? Why millions of people already have one",
+          "published_at": "2026-12-06T00:57:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-037",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "category": "technology",
+      "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T01:04:36Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po",
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "published_at": "2026-12-06T01:04:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-036",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "category": "world",
+      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T02:39:16Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo",
+          "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+          "published_at": "2026-12-06T02:39:16Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-035",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "category": "world",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T03:21:21Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "published_at": "2026-12-06T03:21:21Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-034",
+      "title": "'An extraordinary year' for UK weather",
+      "category": "science",
+      "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T06:25:01Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o",
+          "title": "'An extraordinary year' for UK weather",
+          "published_at": "2026-12-06T06:25:01Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-033",
+      "title": "Cheetah cubs born as part of zoo breeding programme",
+      "category": "science",
+      "summary": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T06:29:25Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o",
+          "title": "Cheetah cubs born as part of zoo breeding programme",
+          "published_at": "2026-12-06T06:29:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-032",
+      "title": "Rare butterfly's future 'can't be taken for granted'",
+      "category": "science",
+      "summary": "Experts warn the survival of Britain's swallowtail butterfly is under threat.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T06:30:24Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo",
+          "title": "Rare butterfly's future 'can't be taken for granted'",
+          "published_at": "2026-12-06T06:30:24Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-031",
+      "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+      "category": "business",
+      "summary": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T07:30:21Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo",
+          "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+          "published_at": "2026-12-06T07:30:21Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-030",
+      "title": "Meet the goats soft-launching Scottish-grown cashmere",
+      "category": "science",
+      "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T08:02:46Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o",
+          "title": "Meet the goats soft-launching Scottish-grown cashmere",
+          "published_at": "2026-12-06T08:02:46Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-029",
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "category": "world",
+      "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T08:58:29Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o",
+          "title": "'Cutting contact with my family was devastating, but I found peace'",
+          "published_at": "2026-12-06T08:58:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-028",
+      "title": "Five celestial events to look out for this winter",
+      "category": "science",
+      "summary": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T09:49:06Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o",
+          "title": "Five celestial events to look out for this winter",
+          "published_at": "2026-12-06T09:49:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-027",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "category": "technology",
+      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T10:17:43Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro",
+          "title": "Hits, misses and hidden gems - the games that made 2026",
+          "published_at": "2026-12-06T10:17:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-026",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "category": "world",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T10:51:18Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
+          "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+          "published_at": "2026-12-06T10:51:18Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-025",
+      "title": "Two British men freed after 18 years in Dubai prison",
+      "category": "business",
+      "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T11:04:08Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo",
+          "title": "Two British men freed after 18 years in Dubai prison",
+          "published_at": "2026-12-06T11:04:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-024",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "category": "world",
+      "summary": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T12:09:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o",
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "published_at": "2026-12-06T12:09:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-023",
+      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "category": "business",
+      "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T12:58:27Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo",
+          "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+          "published_at": "2026-12-06T12:58:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-022",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "category": "world",
+      "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T13:04:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo",
+          "title": "One year on from Bondi Beach shooting, Australia remembers",
+          "published_at": "2026-12-06T13:04:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-021",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "category": "society",
+      "summary": "Police identified the surfer as 22-year-old Phillip Davies.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T13:24:41Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+          "title": "Surfer dies in shark attack in eastern Australia",
+          "published_at": "2026-12-06T13:24:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-020",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "category": "science",
+      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T14:08:35Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o",
+          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+          "published_at": "2026-12-06T14:08:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-019",
+      "title": "Business secretary warns against laws to slow AI development",
+      "category": "technology",
+      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T14:43:37Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o",
+          "title": "Business secretary warns against laws to slow AI development",
+          "published_at": "2026-12-06T14:43:37Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-018",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "category": "world",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T16:45:33Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o",
+          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "published_at": "2026-12-06T16:45:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-017",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "category": "society",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T16:45:42Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
+          "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+          "published_at": "2026-12-06T16:45:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-016",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "category": "world",
+      "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T17:18:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o",
+          "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+          "published_at": "2026-12-06T17:18:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-015",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "category": "world",
+      "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T17:18:09Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo",
+          "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+          "published_at": "2026-12-06T17:18:09Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-014",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "category": "society",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T18:02:44Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "published_at": "2026-12-06T18:02:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-013",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "category": "business",
+      "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T18:46:09Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o",
+          "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+          "published_at": "2026-12-06T18:46:09Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-012",
+      "title": "Gambian president wins third term in tight election",
+      "category": "society",
+      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T18:53:33Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
+          "title": "Gambian president wins third term in tight election",
+          "published_at": "2026-12-06T18:53:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-011",
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "category": "world",
+      "summary": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T19:42:03Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o",
+          "title": "Runner hurt in Colombia crash improving, say team",
+          "published_at": "2026-12-06T19:42:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-010",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "category": "world",
+      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T21:27:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o",
+          "title": "Watch: Destruction as tornadoes hit southern US states",
+          "published_at": "2026-12-06T21:27:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-009",
+      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+      "category": "world",
+      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T22:51:59Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko",
+          "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+          "published_at": "2026-12-06T22:51:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-008",
+      "title": "Dodging rounds and ditching impulse buys \u2013 three ways to save in December",
+      "category": "business",
+      "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T00:05:33Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo",
+          "title": "Dodging rounds and ditching impulse buys \u2013 three ways to save in December",
+          "published_at": "2026-12-07T00:05:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-007",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "category": "business",
+      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T00:05:38Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
+          "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+          "published_at": "2026-12-07T00:05:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-006",
+      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "category": "india",
+      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T00:28:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+          "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+          "published_at": "2026-12-07T00:28:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-005",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "category": "world",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T00:45:21Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "published_at": "2026-12-07T00:45:21Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-004",
+      "title": "New plot lines and corners of Hogwarts \u2013 Harry Potter cast on the new TV show",
+      "category": "world",
+      "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T01:20:04Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo",
+          "title": "New plot lines and corners of Hogwarts \u2013 Harry Potter cast on the new TV show",
+          "published_at": "2026-12-07T01:20:04Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-003",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "category": "world",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T01:32:32Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+          "title": "Eisenkot says he's ready to form Israeli government",
+          "published_at": "2026-12-07T01:32:32Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-002",
+      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "category": "world",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T01:35:32Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo",
+          "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+          "published_at": "2026-12-07T01:35:32Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261207-001",
+      "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+      "category": "business",
+      "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T03:47:59Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
+          "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+          "published_at": "2026-12-07T03:47:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 49,
+    "stories_out": 49,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
