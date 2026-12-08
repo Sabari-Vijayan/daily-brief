@@ -1,0 +1,813 @@
+{
+  "edition_date": "2026-12-08",
+  "generated_at": "2026-12-08T07:54:28.765447Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261208-040",
+        "s-20261208-038",
+        "s-20261208-030",
+        "s-20261208-023",
+        "s-20261208-022",
+        "s-20261208-021",
+        "s-20261208-020",
+        "s-20261208-018",
+        "s-20261208-014",
+        "s-20261208-009",
+        "s-20261208-008",
+        "s-20261208-007",
+        "s-20261208-006",
+        "s-20261208-005",
+        "s-20261208-004"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261208-035",
+        "s-20261208-034",
+        "s-20261208-033",
+        "s-20261208-029",
+        "s-20261208-028",
+        "s-20261208-027",
+        "s-20261208-026",
+        "s-20261208-025",
+        "s-20261208-024",
+        "s-20261208-019",
+        "s-20261208-016",
+        "s-20261208-013",
+        "s-20261208-012",
+        "s-20261208-011",
+        "s-20261208-002"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261208-001",
+        "s-20261208-039",
+        "s-20261208-037",
+        "s-20261208-032",
+        "s-20261208-015"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261208-031",
+        "s-20261208-036",
+        "s-20261208-017",
+        "s-20261208-003"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261208-010"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261208-031",
+      "title": "Otters returning to Welsh rivers after 50 years",
+      "category": "science",
+      "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T10:51:08Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo",
+          "title": "Otters returning to Welsh rivers after 50 years",
+          "published_at": "2026-12-07T10:51:08Z"
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1vzgd3gdo",
+          "title": "Otters make 'remarkable' return to rivers after 50 years",
+          "published_at": "2026-12-07T06:30:24Z"
+        }
+      ],
+      "importance": 7,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-001",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "category": "technology",
+      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T07:30:25Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo",
+          "title": "AI told the BBC how to build and detonate a bomb",
+          "published_at": "2026-12-08T07:30:25Z"
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo",
+          "title": "AI told the BBC how to build and detonate a bomb",
+          "published_at": "2026-12-07T23:02:57Z"
+        }
+      ],
+      "importance": 7,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-040",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "category": "world",
+      "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T21:27:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o",
+          "title": "Watch: Destruction as tornadoes hit southern US states",
+          "published_at": "2026-12-06T21:27:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-039",
+      "title": "Business Daily",
+      "category": "technology",
+      "summary": "What does Jensen Huang's return at Nvidia reveal about the tech sector's star founders?",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T21:30:00Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8ggw",
+          "title": "Business Daily",
+          "published_at": "2026-12-06T21:30:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-038",
+      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+      "category": "world",
+      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "why_it_matters": null,
+      "published_at": "2026-12-06T22:51:59Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko",
+          "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+          "published_at": "2026-12-06T22:51:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-037",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "category": "technology",
+      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T00:28:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+          "title": "India wants to be a chip powerhouse. What's standing in its way?",
+          "published_at": "2026-12-07T00:28:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-036",
+      "title": "Curlews have record year despite extreme weather",
+      "category": "science",
+      "summary": "Numbers of curlew have declined due to decades of habitat loss and changes in farming practices.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T06:16:18Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/crjeq1wnwnj0o",
+          "title": "Curlews have record year despite extreme weather",
+          "published_at": "2026-12-07T06:16:18Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-035",
+      "title": "Warning ticket prices will rise if more budget airlines collapse",
+      "category": "business",
+      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T09:09:20Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
+          "title": "Warning ticket prices will rise if more budget airlines collapse",
+          "published_at": "2026-12-07T09:09:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-034",
+      "title": "Are you already spending too much? Here's how to stop",
+      "category": "business",
+      "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T09:11:39Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo",
+          "title": "Are you already spending too much? Here's how to stop",
+          "published_at": "2026-12-07T09:11:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-033",
+      "title": "Distilleries say tax rises forcing them to change how they work",
+      "category": "business",
+      "summary": "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T09:30:42Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o",
+          "title": "Distilleries say tax rises forcing them to change how they work",
+          "published_at": "2026-12-07T09:30:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-032",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "category": "technology",
+      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T10:47:52Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+          "published_at": "2026-12-07T10:47:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-030",
+      "title": "What do Australian teenagers think of the social media ban one year on?",
+      "category": "world",
+      "summary": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T11:51:28Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo",
+          "title": "What do Australian teenagers think of the social media ban one year on?",
+          "published_at": "2026-12-07T11:51:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-029",
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
+      "category": "business",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T11:56:44Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
+          "title": "New 23-hour-a-day Wall Street trading kicks off",
+          "published_at": "2026-12-07T11:56:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-028",
+      "title": "What this remote location reveals about your energy bills",
+      "category": "business",
+      "summary": "Millions of families face steep rises in energy bills this January when the cap that controls what most households pay for energy is predicted to go up by more than 15 per cent. Zoe Conway investigates why Britain's energy bills are some of the highest in Europe.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T13:11:04Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo",
+          "title": "What this remote location reveals about your energy bills",
+          "published_at": "2026-12-07T13:11:04Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-027",
+      "title": "What does Bezos investment mean for Liverpool?",
+      "category": "business",
+      "summary": "BBC Sport's Sam Harris breaks down Jeff Bezos' new investment into Liverpool.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T14:06:15Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo",
+          "title": "What does Bezos investment mean for Liverpool?",
+          "published_at": "2026-12-07T14:06:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-026",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "category": "business",
+      "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T14:50:45Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o",
+          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "published_at": "2026-12-07T14:50:45Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-025",
+      "title": "I save \u00a310k a year in childcare by crossing the border",
+      "category": "business",
+      "summary": "One parent from Northern Ireland says she saves \u00a310,000 a year by sending her child to a nursery in the Republic.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T14:52:24Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go",
+          "title": "I save \u00a310k a year in childcare by crossing the border",
+          "published_at": "2026-12-07T14:52:24Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-024",
+      "title": "Report calls for government spending transparency",
+      "category": "business",
+      "summary": "Report says it is more important than ever the government can demonstrate how public money is spent.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T15:36:27Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmewv781exqgo",
+          "title": "Report calls for government spending transparency",
+          "published_at": "2026-12-07T15:36:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-023",
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "category": "world",
+      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T17:08:23Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o",
+          "title": "Belgian murderer swaps clothes with daughter to escape prison",
+          "published_at": "2026-12-07T17:08:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-022",
+      "title": "Israel is on the verge of a new government. What next?",
+      "category": "world",
+      "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T19:41:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o",
+          "title": "Israel is on the verge of a new government. What next?",
+          "published_at": "2026-12-07T19:41:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-021",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "category": "world",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T20:04:54Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
+          "title": "What we know about New York subway killing of chef Liang Jie Cai",
+          "published_at": "2026-12-07T20:04:54Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-020",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "category": "world",
+      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T20:59:09Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o",
+          "title": "White House uses $300m in settlement funds for Trump's DC projects",
+          "published_at": "2026-12-07T20:59:09Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-019",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "category": "business",
+      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T21:16:30Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "published_at": "2026-12-07T21:16:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-018",
+      "title": "Snubs and surprises from this year's Golden Globe nominations",
+      "category": "world",
+      "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T21:19:41Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o",
+          "title": "Snubs and surprises from this year's Golden Globe nominations",
+          "published_at": "2026-12-07T21:19:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-017",
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "category": "science",
+      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T21:42:06Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+          "title": "Nasa publishes first images of the Universe from new space telescope",
+          "published_at": "2026-12-07T21:42:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-016",
+      "title": "Social media to be banned for under-16s from May",
+      "category": "business",
+      "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T22:30:03Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
+          "title": "Social media to be banned for under-16s from May",
+          "published_at": "2026-12-07T22:30:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-015",
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "category": "technology",
+      "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T22:30:14Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo",
+          "title": "Seven key questions about the UK's social media ban for under-16s",
+          "published_at": "2026-12-07T22:30:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-014",
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "category": "world",
+      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T23:00:49Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o",
+          "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+          "published_at": "2026-12-07T23:00:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-013",
+      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+      "category": "business",
+      "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T00:00:20Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo",
+          "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+          "published_at": "2026-12-08T00:00:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-012",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "category": "business",
+      "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T01:09:29Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+          "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+          "published_at": "2026-12-08T01:09:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-011",
+      "title": "More than 10,000 homes built on flood-risk land this year",
+      "category": "business",
+      "summary": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T01:30:12Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo",
+          "title": "More than 10,000 homes built on flood-risk land this year",
+          "published_at": "2026-12-08T01:30:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-010",
+      "title": "Moment French billionaire is slapped in the face as he arrives at court",
+      "category": "society",
+      "summary": "French billionaire Vincent Bollor\u00e9 was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T02:05:35Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
+          "title": "Moment French billionaire is slapped in the face as he arrives at court",
+          "published_at": "2026-12-08T02:05:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-009",
+      "title": "Indigenous deaths in custody jump to record level in Australia",
+      "category": "world",
+      "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T02:28:45Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo",
+          "title": "Indigenous deaths in custody jump to record level in Australia",
+          "published_at": "2026-12-08T02:28:45Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-008",
+      "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
+      "category": "world",
+      "summary": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T02:51:57Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o",
+          "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
+          "published_at": "2026-12-08T02:51:57Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-007",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "category": "world",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T03:23:34Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "published_at": "2026-12-08T03:23:34Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-006",
+      "title": "North Koreans told to use app to donate for warships",
+      "category": "world",
+      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T04:19:33Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko",
+          "title": "North Koreans told to use app to donate for warships",
+          "published_at": "2026-12-08T04:19:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-005",
+      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "category": "world",
+      "summary": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T05:00:20Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
+          "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+          "published_at": "2026-12-08T05:00:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-004",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "category": "world",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T05:53:15Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
+          "title": "Two years after Assad, optimism gives way to realism in Syria",
+          "published_at": "2026-12-08T05:53:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-003",
+      "title": "Why are data centres such a big deal in Scotland?",
+      "category": "science",
+      "summary": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T06:08:56Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o",
+          "title": "Why are data centres such a big deal in Scotland?",
+          "published_at": "2026-12-08T06:08:56Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261208-002",
+      "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+      "category": "business",
+      "summary": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T06:52:29Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+          "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+          "published_at": "2026-12-08T06:52:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 42,
+    "stories_out": 40,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
