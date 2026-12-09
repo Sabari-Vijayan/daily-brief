@@ -1,0 +1,1035 @@
+{
+  "edition_date": "2026-12-09",
+  "generated_at": "2026-12-09T07:13:09.123701Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261209-052",
+        "s-20261209-051",
+        "s-20261209-049",
+        "s-20261209-044",
+        "s-20261209-043",
+        "s-20261209-042",
+        "s-20261209-041",
+        "s-20261209-040",
+        "s-20261209-039",
+        "s-20261209-032",
+        "s-20261209-031",
+        "s-20261209-027",
+        "s-20261209-023",
+        "s-20261209-022",
+        "s-20261209-020",
+        "s-20261209-016",
+        "s-20261209-014",
+        "s-20261209-010"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261209-050",
+        "s-20261209-047",
+        "s-20261209-046",
+        "s-20261209-036",
+        "s-20261209-034",
+        "s-20261209-030",
+        "s-20261209-029",
+        "s-20261209-028",
+        "s-20261209-025",
+        "s-20261209-017",
+        "s-20261209-013",
+        "s-20261209-012",
+        "s-20261209-009",
+        "s-20261209-007",
+        "s-20261209-006",
+        "s-20261209-002"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261209-026",
+        "s-20261209-037",
+        "s-20261209-033",
+        "s-20261209-021",
+        "s-20261209-019",
+        "s-20261209-015",
+        "s-20261209-005",
+        "s-20261209-003",
+        "s-20261209-001"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261209-048",
+        "s-20261209-038",
+        "s-20261209-035",
+        "s-20261209-024",
+        "s-20261209-018",
+        "s-20261209-011",
+        "s-20261209-008",
+        "s-20261209-004"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261209-045"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261209-026",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "category": "technology",
+      "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T15:35:55Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo",
+          "title": "AI told the BBC how to build and detonate a bomb",
+          "published_at": "2026-12-08T15:35:55Z"
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo",
+          "title": "AI told the BBC how to build and detonate a bomb",
+          "published_at": "2026-12-07T23:02:57Z"
+        }
+      ],
+      "importance": 7,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-052",
+      "title": "Israel is on the verge of a new government. What next?",
+      "category": "world",
+      "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T19:41:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o",
+          "title": "Israel is on the verge of a new government. What next?",
+          "published_at": "2026-12-07T19:41:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-051",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "category": "world",
+      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T20:59:09Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o",
+          "title": "White House uses $300m in settlement funds for Trump's DC projects",
+          "published_at": "2026-12-07T20:59:09Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-050",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "category": "business",
+      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T21:16:30Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "published_at": "2026-12-07T21:16:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-049",
+      "title": "Snubs and surprises from this year's Golden Globe nominations",
+      "category": "world",
+      "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T21:19:41Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o",
+          "title": "Snubs and surprises from this year's Golden Globe nominations",
+          "published_at": "2026-12-07T21:19:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-048",
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "category": "science",
+      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T21:42:06Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+          "title": "Nasa publishes first images of the Universe from new space telescope",
+          "published_at": "2026-12-07T21:42:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-047",
+      "title": "Social media to be banned for under-16s from May",
+      "category": "business",
+      "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "why_it_matters": null,
+      "published_at": "2026-12-07T22:30:03Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po",
+          "title": "Social media to be banned for under-16s from May",
+          "published_at": "2026-12-07T22:30:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-046",
+      "title": "More than 10,000 homes built on flood-risk land this year",
+      "category": "business",
+      "summary": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T01:30:12Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo",
+          "title": "More than 10,000 homes built on flood-risk land this year",
+          "published_at": "2026-12-08T01:30:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-045",
+      "title": "Moment French billionaire is slapped in the face as he arrives at court",
+      "category": "society",
+      "summary": "French billionaire Vincent Bollor\u00e9 was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T02:05:35Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo",
+          "title": "Moment French billionaire is slapped in the face as he arrives at court",
+          "published_at": "2026-12-08T02:05:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-044",
+      "title": "Indigenous deaths in custody jump to record level in Australia",
+      "category": "world",
+      "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T02:28:45Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo",
+          "title": "Indigenous deaths in custody jump to record level in Australia",
+          "published_at": "2026-12-08T02:28:45Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-043",
+      "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
+      "category": "world",
+      "summary": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T02:51:57Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o",
+          "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
+          "published_at": "2026-12-08T02:51:57Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-042",
+      "title": "North Koreans told to use app to donate for warships",
+      "category": "world",
+      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T04:19:33Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko",
+          "title": "North Koreans told to use app to donate for warships",
+          "published_at": "2026-12-08T04:19:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-041",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "category": "world",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T05:53:15Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo",
+          "title": "Two years after Assad, optimism gives way to realism in Syria",
+          "published_at": "2026-12-08T05:53:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-040",
+      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "category": "world",
+      "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T08:09:19Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo",
+          "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+          "published_at": "2026-12-08T08:09:19Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-039",
+      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+      "category": "world",
+      "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T08:53:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo",
+          "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+          "published_at": "2026-12-08T08:53:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-038",
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "category": "science",
+      "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T09:21:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko",
+          "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+          "published_at": "2026-12-08T09:21:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-037",
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "category": "technology",
+      "summary": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T09:59:39Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo",
+          "title": "Seven key questions about the UK's social media ban for under-16s",
+          "published_at": "2026-12-08T09:59:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-036",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "category": "business",
+      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T10:17:17Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo",
+          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+          "published_at": "2026-12-08T10:17:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-035",
+      "title": "'Serious concerns' over drone factory expansion plans",
+      "category": "science",
+      "summary": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T11:07:32Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo",
+          "title": "'Serious concerns' over drone factory expansion plans",
+          "published_at": "2026-12-08T11:07:32Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-034",
+      "title": "India to release bulk whisky held in trade tariff row",
+      "category": "business",
+      "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T11:13:22Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo",
+          "title": "India to release bulk whisky held in trade tariff row",
+          "published_at": "2026-12-08T11:13:22Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-033",
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "category": "technology",
+      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T11:35:44Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
+          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+          "published_at": "2026-12-08T11:35:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-032",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "category": "world",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T12:18:11Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "published_at": "2026-12-08T12:18:11Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-031",
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "category": "world",
+      "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T12:34:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o",
+          "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+          "published_at": "2026-12-08T12:34:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-030",
+      "title": "Tories pledge to scrap stamp duty on shares for most companies",
+      "category": "business",
+      "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T12:40:14Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo",
+          "title": "Tories pledge to scrap stamp duty on shares for most companies",
+          "published_at": "2026-12-08T12:40:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-029",
+      "title": "Trump given NBA championship ring",
+      "category": "business",
+      "summary": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T12:59:47Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko",
+          "title": "Trump given NBA championship ring",
+          "published_at": "2026-12-08T12:59:47Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-028",
+      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+      "category": "business",
+      "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T13:37:16Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo",
+          "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+          "published_at": "2026-12-08T13:37:16Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-027",
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "category": "world",
+      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T15:16:32Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go",
+          "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+          "published_at": "2026-12-08T15:16:32Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-025",
+      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+      "category": "business",
+      "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T15:47:05Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo",
+          "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+          "published_at": "2026-12-08T15:47:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-024",
+      "title": "Huge clouds of river foam 'occurred naturally'",
+      "category": "science",
+      "summary": "It comes after concerns were previously raised about pennywort in the same stretch of water.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T16:16:32Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo",
+          "title": "Huge clouds of river foam 'occurred naturally'",
+          "published_at": "2026-12-08T16:16:32Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-023",
+      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "category": "world",
+      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T16:42:33Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o",
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "published_at": "2026-12-08T16:42:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-022",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "category": "world",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T16:56:50Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "published_at": "2026-12-08T16:56:50Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-021",
+      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "category": "technology",
+      "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T17:14:28Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo",
+          "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+          "published_at": "2026-12-08T17:14:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-020",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "category": "world",
+      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T17:18:43Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
+          "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+          "published_at": "2026-12-08T17:18:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-019",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "category": "technology",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T17:47:05Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "published_at": "2026-12-08T17:47:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-018",
+      "title": "Why are data centres such a big deal in Scotland?",
+      "category": "science",
+      "summary": "At least 21 huge data centres are planned in Scotland, causing significant concern for campaigners.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T18:33:33Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o",
+          "title": "Why are data centres such a big deal in Scotland?",
+          "published_at": "2026-12-08T18:33:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-017",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "category": "business",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T18:58:15Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "published_at": "2026-12-08T18:58:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-016",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "category": "world",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T19:15:56Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
+          "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+          "published_at": "2026-12-08T19:15:56Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-015",
+      "title": "Tech Life",
+      "category": "technology",
+      "summary": "AI is helping to provide essential government services to the people of Ukraine.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T21:00:00Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz",
+          "title": "Tech Life",
+          "published_at": "2026-12-08T21:00:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-014",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "category": "world",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "why_it_matters": null,
+      "published_at": "2026-12-08T23:10:52Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
+          "title": "What we know about New York subway killing of chef Liang Jie Cai",
+          "published_at": "2026-12-08T23:10:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-013",
+      "title": "A resurgence for the soap that grows on trees",
+      "category": "business",
+      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T00:00:08Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro",
+          "title": "A resurgence for the soap that grows on trees",
+          "published_at": "2026-12-09T00:00:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-012",
+      "title": "Millions of people will get a \u00a310 Christmas bonus - who gets it and when?",
+      "category": "business",
+      "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T00:00:11Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo",
+          "title": "Millions of people will get a \u00a310 Christmas bonus - who gets it and when?",
+          "published_at": "2026-12-09T00:00:11Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-011",
+      "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+      "category": "science",
+      "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T01:21:51Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo",
+          "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+          "published_at": "2026-12-09T01:21:51Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-010",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "category": "world",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T02:54:35Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "published_at": "2026-12-09T02:54:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-009",
+      "title": "Ferrari boss says controversial EV was launched in wrong colour",
+      "category": "business",
+      "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T04:23:48Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
+          "title": "Ferrari boss says controversial EV was launched in wrong colour",
+          "published_at": "2026-12-09T04:23:48Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-008",
+      "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+      "category": "science",
+      "summary": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T06:04:41Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o",
+          "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+          "published_at": "2026-12-09T06:04:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-007",
+      "title": "'Sikh temple helped my mum at Christmas'",
+      "category": "business",
+      "summary": "Families in one of the most deprived areas of Warwickshire are benefiting from local goodwill.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T06:08:25Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr105045xno",
+          "title": "'Sikh temple helped my mum at Christmas'",
+          "published_at": "2026-12-09T06:08:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-006",
+      "title": "Toy swap event cuts Christmas costs and waste",
+      "category": "business",
+      "summary": "Organisers described the event as \"heaving\" and a \"win-win\" for families.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T06:23:37Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2z40dzllo",
+          "title": "Toy swap event cuts Christmas costs and waste",
+          "published_at": "2026-12-09T06:23:37Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-005",
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "category": "technology",
+      "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T06:25:30Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
+          "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+          "published_at": "2026-12-09T06:25:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-004",
+      "title": "Fears over climate change impact on sugar prices",
+      "category": "science",
+      "summary": "Slough sugar factory warns climate change could drive up prices.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T06:25:53Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo",
+          "title": "Fears over climate change impact on sugar prices",
+          "published_at": "2026-12-09T06:25:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-003",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "category": "technology",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T06:36:58Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+          "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+          "published_at": "2026-12-09T06:36:58Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-002",
+      "title": "'Oil costs are so high I boil a kettle to wash up'",
+      "category": "business",
+      "summary": "With oil prices high, resident and businesses are having to find new ways to save money.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T06:38:04Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo",
+          "title": "'Oil costs are so high I boil a kettle to wash up'",
+          "published_at": "2026-12-09T06:38:04Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261209-001",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "category": "technology",
+      "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "why_it_matters": null,
+      "published_at": "2026-12-09T06:45:37Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
+          "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+          "published_at": "2026-12-09T06:45:37Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 53,
+    "stories_out": 52,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
