@@ -1,0 +1,1236 @@
+{
+  "edition_date": "2026-12-11",
+  "generated_at": "2026-12-11T11:49:27.187870Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261211-022",
+        "s-20261211-053",
+        "s-20261211-052",
+        "s-20261211-044",
+        "s-20261211-040",
+        "s-20261211-037",
+        "s-20261211-035",
+        "s-20261211-034",
+        "s-20261211-033",
+        "s-20261211-032",
+        "s-20261211-028",
+        "s-20261211-027",
+        "s-20261211-026",
+        "s-20261211-017",
+        "s-20261211-015",
+        "s-20261211-007",
+        "s-20261211-001"
+      ]
+    },
+    {
+      "key": "india",
+      "stories": [
+        "s-20261211-057",
+        "s-20261211-021"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261211-062",
+        "s-20261211-059",
+        "s-20261211-056",
+        "s-20261211-055",
+        "s-20261211-049",
+        "s-20261211-047",
+        "s-20261211-046",
+        "s-20261211-043",
+        "s-20261211-042",
+        "s-20261211-041",
+        "s-20261211-039",
+        "s-20261211-030",
+        "s-20261211-025",
+        "s-20261211-024",
+        "s-20261211-023",
+        "s-20261211-019",
+        "s-20261211-012",
+        "s-20261211-011",
+        "s-20261211-010",
+        "s-20261211-008",
+        "s-20261211-004"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261211-060",
+        "s-20261211-058",
+        "s-20261211-050",
+        "s-20261211-045",
+        "s-20261211-038",
+        "s-20261211-031",
+        "s-20261211-018",
+        "s-20261211-016",
+        "s-20261211-005",
+        "s-20261211-003",
+        "s-20261211-002"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261211-051",
+        "s-20261211-061",
+        "s-20261211-048",
+        "s-20261211-029",
+        "s-20261211-014",
+        "s-20261211-013",
+        "s-20261211-006"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261211-054",
+        "s-20261211-036",
+        "s-20261211-020",
+        "s-20261211-009"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261211-051",
+      "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+      "category": "science",
+      "summary": "El Ni\u00f1o stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T11:22:42Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no",
+          "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+          "published_at": "2026-12-10T11:22:42Z"
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo",
+          "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+          "published_at": "2026-12-10T00:31:09Z"
+        }
+      ],
+      "importance": 7,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-022",
+      "title": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
+      "category": "world",
+      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T00:12:22Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po",
+          "title": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
+          "published_at": "2026-12-11T00:12:22Z"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo",
+          "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+          "published_at": "2026-12-10T22:12:55Z"
+        }
+      ],
+      "importance": 7,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-062",
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "category": "business",
+      "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T00:00:10Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno",
+          "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+          "published_at": "2026-12-10T00:00:10Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-061",
+      "title": "Why this super El Ni\u00f1o is raising new questions about our changing climate",
+      "category": "science",
+      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Ni\u00f1o stronger?",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T00:27:23Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
+          "title": "Why this super El Ni\u00f1o is raising new questions about our changing climate",
+          "published_at": "2026-12-10T00:27:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-060",
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+      "category": "technology",
+      "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T03:04:24Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
+          "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+          "published_at": "2026-12-10T03:04:24Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-059",
+      "title": "What Jensen Huang's $1 Nvidia salary actually means",
+      "category": "business",
+      "summary": "In its filing to the US Securities and Exchange Commission, Nvidia said Jensen Huang had agreed \"to reduce his annual base salary to $1\". After returning to lead the company he co-founded, Huang agreed to have his base pay cut from a previous salary of $1.5m, and receive no bonuses until 2028.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T07:44:17Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo",
+          "title": "What Jensen Huang's $1 Nvidia salary actually means",
+          "published_at": "2026-12-10T07:44:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-058",
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "category": "technology",
+      "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T08:18:07Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo",
+          "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+          "published_at": "2026-12-10T08:18:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-057",
+      "title": "Elephants join search for Indian tiger on the loose for six days",
+      "category": "india",
+      "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T09:53:36Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo",
+          "title": "Elephants join search for Indian tiger on the loose for six days",
+          "published_at": "2026-12-10T09:53:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-056",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "category": "business",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T10:10:25Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "published_at": "2026-12-10T10:10:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-055",
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "category": "business",
+      "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T10:26:20Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+          "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+          "published_at": "2026-12-10T10:26:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-054",
+      "title": "Tax rebates to help councils clear up illegal waste sites",
+      "category": "society",
+      "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T11:10:54Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo",
+          "title": "Tax rebates to help councils clear up illegal waste sites",
+          "published_at": "2026-12-10T11:10:54Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-053",
+      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+      "category": "world",
+      "summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T11:18:16Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o",
+          "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+          "published_at": "2026-12-10T11:18:16Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-052",
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "category": "world",
+      "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T11:20:41Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo",
+          "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+          "published_at": "2026-12-10T11:20:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-050",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "category": "technology",
+      "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T11:25:53Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
+          "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+          "published_at": "2026-12-10T11:25:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-049",
+      "title": "A \u00a317 foundation bought online left a burning rash. Here's how to spot fake make-up",
+      "category": "business",
+      "summary": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T12:03:26Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo",
+          "title": "A \u00a317 foundation bought online left a burning rash. Here's how to spot fake make-up",
+          "published_at": "2026-12-10T12:03:26Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-048",
+      "title": "Second terminal to reopen at Holyhead Port in the new year",
+      "category": "science",
+      "summary": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T12:09:06Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o",
+          "title": "Second terminal to reopen at Holyhead Port in the new year",
+          "published_at": "2026-12-10T12:09:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-047",
+      "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+      "category": "business",
+      "summary": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T12:48:14Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo",
+          "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+          "published_at": "2026-12-10T12:48:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-046",
+      "title": "Politicians approve budget 'to steady ship'",
+      "category": "business",
+      "summary": "The States Assembly votes for the budget but several politicians say it does not go far enough.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T13:11:28Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crx271lppyeqo",
+          "title": "Politicians approve budget 'to steady ship'",
+          "published_at": "2026-12-10T13:11:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-045",
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "category": "technology",
+      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T13:26:22Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo",
+          "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+          "published_at": "2026-12-10T13:26:22Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-044",
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "category": "world",
+      "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T13:44:50Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
+          "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+          "published_at": "2026-12-10T13:44:50Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-043",
+      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "category": "business",
+      "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T14:17:21Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo",
+          "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+          "published_at": "2026-12-10T14:17:21Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-042",
+      "title": "US inflation steady at 3.7% - here's what is happening with prices",
+      "category": "business",
+      "summary": "US inflation eased slightly in November due to lower petrol prices.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T14:37:50Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o",
+          "title": "US inflation steady at 3.7% - here's what is happening with prices",
+          "published_at": "2026-12-10T14:37:50Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-041",
+      "title": "Gatwick Airport announces \u00a37bn investment",
+      "category": "business",
+      "summary": "The airport's chief executive says this is the largest investment in Gatwick's history.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T14:54:14Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o",
+          "title": "Gatwick Airport announces \u00a37bn investment",
+          "published_at": "2026-12-10T14:54:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-040",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "category": "world",
+      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T15:21:37Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o",
+          "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+          "published_at": "2026-12-10T15:21:37Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-039",
+      "title": "Woman claims \u00a312m lottery prize after ticket thrown in bin",
+      "category": "business",
+      "summary": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T15:32:07Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/cwlymezxx041o",
+          "title": "Woman claims \u00a312m lottery prize after ticket thrown in bin",
+          "published_at": "2026-12-10T15:32:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-038",
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "category": "technology",
+      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T16:09:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
+          "title": "ChatGPT spots man is having stroke in chat about tech support",
+          "published_at": "2026-12-10T16:09:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-037",
+      "title": "What can Germany's far-right AfD do with its new power in east?",
+      "category": "world",
+      "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T16:12:12Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
+          "title": "What can Germany's far-right AfD do with its new power in east?",
+          "published_at": "2026-12-10T16:12:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-036",
+      "title": "How much crime is there on the New York City subway?",
+      "category": "society",
+      "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T16:46:44Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o",
+          "title": "How much crime is there on the New York City subway?",
+          "published_at": "2026-12-10T16:46:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-035",
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "category": "world",
+      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T17:31:39Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
+          "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+          "published_at": "2026-12-10T17:31:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-034",
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "category": "world",
+      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T18:01:01Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o",
+          "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+          "published_at": "2026-12-10T18:01:01Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-033",
+      "title": "President Trump is now an FBI Special Agent. What does that mean?",
+      "category": "world",
+      "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T18:59:39Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo",
+          "title": "President Trump is now an FBI Special Agent. What does that mean?",
+          "published_at": "2026-12-10T18:59:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-032",
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "category": "world",
+      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T19:23:11Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
+          "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "published_at": "2026-12-10T19:23:11Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-031",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "category": "technology",
+      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T19:28:58Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
+          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+          "published_at": "2026-12-10T19:28:58Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-030",
+      "title": "Construction jobs shielded as visa rules tightened further",
+      "category": "business",
+      "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T19:49:11Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o",
+          "title": "Construction jobs shielded as visa rules tightened further",
+          "published_at": "2026-12-10T19:49:11Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-029",
+      "title": "BBC Inside Science",
+      "category": "science",
+      "summary": "The latest from the 2026 American Geophysical Union meeting in San Francisco.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T21:00:00Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978q",
+          "title": "BBC Inside Science",
+          "published_at": "2026-12-10T21:00:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-028",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "category": "world",
+      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T21:05:53Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
+          "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+          "published_at": "2026-12-10T21:05:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-027",
+      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+      "category": "world",
+      "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T21:37:53Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo",
+          "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+          "published_at": "2026-12-10T21:37:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-026",
+      "title": "Looking back at the career of American Pie singer Don McLean",
+      "category": "world",
+      "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T22:16:10Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o",
+          "title": "Looking back at the career of American Pie singer Don McLean",
+          "published_at": "2026-12-10T22:16:10Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-025",
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "category": "business",
+      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+      "why_it_matters": null,
+      "published_at": "2026-12-10T23:43:05Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go",
+          "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+          "published_at": "2026-12-10T23:43:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-024",
+      "title": "Should you always go to work socials?",
+      "category": "business",
+      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T00:01:36Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
+          "title": "Should you always go to work socials?",
+          "published_at": "2026-12-11T00:01:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-023",
+      "title": "Why packaging is becoming collectable",
+      "category": "business",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T00:02:31Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o",
+          "title": "Why packaging is becoming collectable",
+          "published_at": "2026-12-11T00:02:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-021",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "category": "india",
+      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T00:42:04Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o",
+          "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+          "published_at": "2026-12-11T00:42:04Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-020",
+      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+      "category": "society",
+      "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T00:57:03Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo",
+          "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+          "published_at": "2026-12-11T00:57:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-019",
+      "title": "More than \u00a39bn lost to Covid fraud still to be recovered, MPs warn",
+      "category": "business",
+      "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T01:34:21Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o",
+          "title": "More than \u00a39bn lost to Covid fraud still to be recovered, MPs warn",
+          "published_at": "2026-12-11T01:34:21Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-018",
+      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+      "category": "technology",
+      "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T03:11:04Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o",
+          "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+          "published_at": "2026-12-11T03:11:04Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-017",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "category": "world",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T04:17:38Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
+          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+          "published_at": "2026-12-11T04:17:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-016",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "category": "technology",
+      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T04:44:15Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
+          "title": "Who is Time Person of The Year Dario Amodei?",
+          "published_at": "2026-12-11T04:44:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-015",
+      "title": "Africa's $10bn startup boom in question as firms close shop",
+      "category": "world",
+      "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T04:57:17Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o",
+          "title": "Africa's $10bn startup boom in question as firms close shop",
+          "published_at": "2026-12-11T04:57:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-014",
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "category": "science",
+      "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T06:02:24Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o",
+          "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+          "published_at": "2026-12-11T06:02:24Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-013",
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "category": "science",
+      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T06:03:06Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o",
+          "title": "Cubans' mental health at breaking point as US blockade bites",
+          "published_at": "2026-12-11T06:03:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-012",
+      "title": "Christmas gifts donated for 1,400 children",
+      "category": "business",
+      "summary": "More than 800 referrals have been made to a charity providing Christmas gifts for children in Bristol.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T06:15:25Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo",
+          "title": "Christmas gifts donated for 1,400 children",
+          "published_at": "2026-12-11T06:15:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-011",
+      "title": "Mice destroy \u00a310k of donated toys before Christmas",
+      "category": "business",
+      "summary": "The Toy Project rehomes unwanted toys, selling some through its shops and donating others.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T06:19:42Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko",
+          "title": "Mice destroy \u00a310k of donated toys before Christmas",
+          "published_at": "2026-12-11T06:19:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-010",
+      "title": "What GWR renationalisation means for passengers",
+      "category": "business",
+      "summary": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T06:20:05Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o",
+          "title": "What GWR renationalisation means for passengers",
+          "published_at": "2026-12-11T06:20:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-009",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "category": "society",
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T08:02:42Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "published_at": "2026-12-11T08:02:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-008",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "category": "business",
+      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T08:45:53Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
+          "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+          "published_at": "2026-12-11T08:45:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-007",
+      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+      "category": "world",
+      "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T08:58:59Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo",
+          "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+          "published_at": "2026-12-11T08:58:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-006",
+      "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+      "category": "science",
+      "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T09:28:48Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno",
+          "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+          "published_at": "2026-12-11T09:28:48Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-005",
+      "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "category": "technology",
+      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T09:45:23Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
+          "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+          "published_at": "2026-12-11T09:45:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-004",
+      "title": "UK economy stalls in October but overall growth robust",
+      "category": "business",
+      "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T10:07:51Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
+          "title": "UK economy stalls in October but overall growth robust",
+          "published_at": "2026-12-11T10:07:51Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-003",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "category": "technology",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T11:02:30Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "published_at": "2026-12-11T11:02:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-002",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "category": "technology",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T11:15:53Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+          "published_at": "2026-12-11T11:15:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261211-001",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "category": "world",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T11:40:39Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "published_at": "2026-12-11T11:40:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 64,
+    "stories_out": 62,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
