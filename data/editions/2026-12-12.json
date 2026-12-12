@@ -1,0 +1,958 @@
+{
+  "edition_date": "2026-12-12",
+  "generated_at": "2026-12-12T11:59:45.074248Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261212-040",
+        "s-20261212-035",
+        "s-20261212-032",
+        "s-20261212-028",
+        "s-20261212-025",
+        "s-20261212-024",
+        "s-20261212-022",
+        "s-20261212-020",
+        "s-20261212-017",
+        "s-20261212-015",
+        "s-20261212-013",
+        "s-20261212-011",
+        "s-20261212-010",
+        "s-20261212-006",
+        "s-20261212-002",
+        "s-20261212-001"
+      ]
+    },
+    {
+      "key": "india",
+      "stories": [
+        "s-20261212-046",
+        "s-20261212-016"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261212-048",
+        "s-20261212-047",
+        "s-20261212-044",
+        "s-20261212-041",
+        "s-20261212-037",
+        "s-20261212-034",
+        "s-20261212-031",
+        "s-20261212-030",
+        "s-20261212-029",
+        "s-20261212-018",
+        "s-20261212-012",
+        "s-20261212-009",
+        "s-20261212-008",
+        "s-20261212-005",
+        "s-20261212-003"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261212-043",
+        "s-20261212-038",
+        "s-20261212-036",
+        "s-20261212-033",
+        "s-20261212-027",
+        "s-20261212-026",
+        "s-20261212-019",
+        "s-20261212-014"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261212-042",
+        "s-20261212-039",
+        "s-20261212-023",
+        "s-20261212-007"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261212-045",
+        "s-20261212-021",
+        "s-20261212-004"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261212-048",
+      "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+      "category": "business",
+      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T00:01:36Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo",
+          "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+          "published_at": "2026-12-11T00:01:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-047",
+      "title": "Why packaging is becoming collectable",
+      "category": "business",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T00:02:31Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o",
+          "title": "Why packaging is becoming collectable",
+          "published_at": "2026-12-11T00:02:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-046",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "category": "india",
+      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T00:42:04Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o",
+          "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+          "published_at": "2026-12-11T00:42:04Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-045",
+      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+      "category": "society",
+      "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T00:57:03Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo",
+          "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+          "published_at": "2026-12-11T00:57:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-044",
+      "title": "More than \u00a39bn lost to Covid fraud still to be recovered, MPs warn",
+      "category": "business",
+      "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T01:34:21Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o",
+          "title": "More than \u00a39bn lost to Covid fraud still to be recovered, MPs warn",
+          "published_at": "2026-12-11T01:34:21Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-043",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "category": "technology",
+      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T04:44:15Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
+          "title": "Who is Time Person of The Year Dario Amodei?",
+          "published_at": "2026-12-11T04:44:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-042",
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "category": "science",
+      "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T06:02:24Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o",
+          "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+          "published_at": "2026-12-11T06:02:24Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-041",
+      "title": "What GWR renationalisation means for passengers",
+      "category": "business",
+      "summary": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T06:20:05Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o",
+          "title": "What GWR renationalisation means for passengers",
+          "published_at": "2026-12-11T06:20:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-040",
+      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+      "category": "world",
+      "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T08:58:59Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo",
+          "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+          "published_at": "2026-12-11T08:58:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-039",
+      "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+      "category": "science",
+      "summary": "Nick Cheales, from Peebles, has cleared away huge swathes of Himalayan balsam along the River Tweed.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T09:28:48Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno",
+          "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+          "published_at": "2026-12-11T09:28:48Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-038",
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "category": "technology",
+      "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T09:45:23Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o",
+          "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+          "published_at": "2026-12-11T09:45:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-037",
+      "title": "UK economy stalls in October but overall growth robust",
+      "category": "business",
+      "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T10:07:51Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo",
+          "title": "UK economy stalls in October but overall growth robust",
+          "published_at": "2026-12-11T10:07:51Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-036",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "category": "technology",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T11:15:53Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+          "published_at": "2026-12-11T11:15:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-035",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "category": "world",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T11:40:39Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "published_at": "2026-12-11T11:40:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-034",
+      "title": "We are championing 'overlooked' independent businesses",
+      "category": "business",
+      "summary": "An initiative aiming to promote independent businesses in an area that one worker believes can be \"overlooked\" has been launched by four Oxford colleges.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T12:29:12Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o",
+          "title": "We are championing 'overlooked' independent businesses",
+          "published_at": "2026-12-11T12:29:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-033",
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "category": "technology",
+      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T12:32:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
+          "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+          "published_at": "2026-12-11T12:32:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-032",
+      "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+      "category": "world",
+      "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T13:18:53Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo",
+          "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+          "published_at": "2026-12-11T13:18:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-031",
+      "title": "NHS contract with Palantir to cost three times original estimate",
+      "category": "business",
+      "summary": "The original estimate was \u00a3163m over five years until 2029, but the NHS now expects to spend \u00a3570m.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T13:44:53Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o",
+          "title": "NHS contract with Palantir to cost three times original estimate",
+          "published_at": "2026-12-11T13:44:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-030",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "category": "business",
+      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T13:47:05Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
+          "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+          "published_at": "2026-12-11T13:47:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-029",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "category": "business",
+      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T13:53:36Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+          "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+          "published_at": "2026-12-11T13:53:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-028",
+      "title": "Children allowed to keep gold jewellery worth \u20ac28,000 found in German woods",
+      "category": "world",
+      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T15:11:21Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go",
+          "title": "Children allowed to keep gold jewellery worth \u20ac28,000 found in German woods",
+          "published_at": "2026-12-11T15:11:21Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-027",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "category": "technology",
+      "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T16:02:35Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+          "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+          "published_at": "2026-12-11T16:02:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-026",
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "category": "technology",
+      "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T16:21:44Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo",
+          "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+          "published_at": "2026-12-11T16:21:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-025",
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "category": "world",
+      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T16:43:48Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko",
+          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "published_at": "2026-12-11T16:43:48Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-024",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "category": "world",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T17:03:26Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
+          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+          "published_at": "2026-12-11T17:03:26Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-023",
+      "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+      "category": "science",
+      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T17:06:23Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
+          "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
+          "published_at": "2026-12-11T17:06:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-022",
+      "title": "Napoleon sword sells for \u20ac3.16m but must remain permanently in France",
+      "category": "world",
+      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T17:48:41Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o",
+          "title": "Napoleon sword sells for \u20ac3.16m but must remain permanently in France",
+          "published_at": "2026-12-11T17:48:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-021",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "category": "society",
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T18:56:18Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "published_at": "2026-12-11T18:56:18Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-020",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "category": "world",
+      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T19:32:10Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o",
+          "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+          "published_at": "2026-12-11T19:32:10Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-019",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "category": "technology",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T20:56:01Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "published_at": "2026-12-11T20:56:01Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-018",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "category": "business",
+      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T21:49:15Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo",
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "published_at": "2026-12-11T21:49:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-017",
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "category": "world",
+      "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T23:09:01Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo",
+          "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+          "published_at": "2026-12-11T23:09:01Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-016",
+      "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+      "category": "india",
+      "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+      "why_it_matters": null,
+      "published_at": "2026-12-11T23:37:14Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo",
+          "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+          "published_at": "2026-12-11T23:37:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-015",
+      "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+      "category": "world",
+      "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T00:32:35Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro",
+          "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+          "published_at": "2026-12-12T00:32:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-014",
+      "title": "Tech Now",
+      "category": "technology",
+      "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T01:00:00Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5",
+          "title": "Tech Now",
+          "published_at": "2026-12-12T01:00:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-013",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "category": "world",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T01:25:30Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "published_at": "2026-12-12T01:25:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-012",
+      "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+      "category": "business",
+      "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T03:26:49Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o",
+          "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+          "published_at": "2026-12-12T03:26:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-011",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "category": "world",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T03:54:14Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "published_at": "2026-12-12T03:54:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-010",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "category": "world",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T06:02:14Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "published_at": "2026-12-12T06:02:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-009",
+      "title": "Mechanics warn social media DIY car repairs can be dangerous",
+      "category": "business",
+      "summary": "Garage owners report increase in DIY repairs as drivers turn to social media for advice.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T07:05:38Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do",
+          "title": "Mechanics warn social media DIY car repairs can be dangerous",
+          "published_at": "2026-12-12T07:05:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-008",
+      "title": "Recycling centre looking to make Christmas more affordable",
+      "category": "business",
+      "summary": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T07:05:58Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo",
+          "title": "Recycling centre looking to make Christmas more affordable",
+          "published_at": "2026-12-12T07:05:58Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-007",
+      "title": "Rare bats get \u00a3260,000 home renovation to protect species",
+      "category": "science",
+      "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T07:12:44Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo",
+          "title": "Rare bats get \u00a3260,000 home renovation to protect species",
+          "published_at": "2026-12-12T07:12:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-006",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "category": "world",
+      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T07:42:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
+          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+          "published_at": "2026-12-12T07:42:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-005",
+      "title": "Food bank fears closure could lead to shoplifting",
+      "category": "business",
+      "summary": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T09:07:35Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro",
+          "title": "Food bank fears closure could lead to shoplifting",
+          "published_at": "2026-12-12T09:07:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-004",
+      "title": "Free kids' Christmas events at 'challenging time'",
+      "category": "society",
+      "summary": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T09:17:46Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo",
+          "title": "Free kids' Christmas events at 'challenging time'",
+          "published_at": "2026-12-12T09:17:46Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-003",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "category": "business",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T11:14:55Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "published_at": "2026-12-12T11:14:55Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-002",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "category": "world",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T11:25:39Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "published_at": "2026-12-12T11:25:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261212-001",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "category": "world",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T11:33:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o",
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "published_at": "2026-12-12T11:33:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 48,
+    "stories_out": 48,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
