@@ -1,0 +1,787 @@
+{
+  "edition_date": "2026-12-14",
+  "generated_at": "2026-12-14T10:15:54.822083Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261214-038",
+        "s-20261214-030",
+        "s-20261214-028",
+        "s-20261214-027",
+        "s-20261214-026",
+        "s-20261214-025",
+        "s-20261214-021",
+        "s-20261214-019",
+        "s-20261214-017",
+        "s-20261214-015",
+        "s-20261214-014",
+        "s-20261214-007",
+        "s-20261214-006",
+        "s-20261214-003"
+      ]
+    },
+    {
+      "key": "india",
+      "stories": [
+        "s-20261214-034",
+        "s-20261214-010",
+        "s-20261214-009"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261214-039",
+        "s-20261214-037",
+        "s-20261214-036",
+        "s-20261214-035",
+        "s-20261214-033",
+        "s-20261214-032",
+        "s-20261214-031",
+        "s-20261214-023",
+        "s-20261214-020",
+        "s-20261214-012",
+        "s-20261214-011",
+        "s-20261214-004",
+        "s-20261214-001"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261214-024",
+        "s-20261214-022",
+        "s-20261214-016"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261214-029",
+        "s-20261214-018",
+        "s-20261214-013",
+        "s-20261214-008",
+        "s-20261214-005"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261214-002"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261214-039",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "category": "business",
+      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+      "why_it_matters": null,
+      "published_at": "2026-12-12T22:59:55Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o",
+          "title": "500 applications and no luck: A top student's battle to find a job in China",
+          "published_at": "2026-12-12T22:59:55Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-038",
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "category": "world",
+      "summary": "Thousands of people evacuated from the area around Bari\u010d were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T00:02:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo",
+          "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+          "published_at": "2026-12-13T00:02:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-037",
+      "title": "A \u00a322 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "category": "business",
+      "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T00:03:30Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko",
+          "title": "A \u00a322 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+          "published_at": "2026-12-13T00:03:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-036",
+      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+      "category": "business",
+      "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T00:27:57Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
+          "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+          "published_at": "2026-12-13T00:27:57Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-035",
+      "title": "How to keep your parcels safe from thieves ahead of Christmas",
+      "category": "business",
+      "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T01:30:35Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
+          "title": "How to keep your parcels safe from thieves ahead of Christmas",
+          "published_at": "2026-12-13T01:30:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-034",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "category": "india",
+      "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T02:25:54Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+          "title": "Escaped tiger recaptured alive in India after a week on loose",
+          "published_at": "2026-12-13T02:25:54Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-033",
+      "title": "Palace warning over Andrew bankers' North Korea links",
+      "category": "business",
+      "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T06:01:25Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
+          "title": "Palace warning over Andrew bankers' North Korea links",
+          "published_at": "2026-12-13T06:01:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-032",
+      "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+      "category": "business",
+      "summary": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T07:12:23Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o",
+          "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+          "published_at": "2026-12-13T07:12:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-031",
+      "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+      "category": "business",
+      "summary": "Lucy Matthews works and gets universal credit, but says she cannot afford to have her tooth fixed.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T07:13:08Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo",
+          "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+          "published_at": "2026-12-13T07:13:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-030",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "category": "world",
+      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T10:38:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o",
+          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "published_at": "2026-12-13T10:38:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-029",
+      "title": "Rare species of spider found in Wales for the first time",
+      "category": "science",
+      "summary": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T12:50:20Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o",
+          "title": "Rare species of spider found in Wales for the first time",
+          "published_at": "2026-12-13T12:50:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-028",
+      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+      "category": "world",
+      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T18:45:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro",
+          "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+          "published_at": "2026-12-13T18:45:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-027",
+      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "category": "world",
+      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T19:02:42Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno",
+          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+          "published_at": "2026-12-13T19:02:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-026",
+      "title": "Journey drummer Deen Castronovo dies aged 62",
+      "category": "world",
+      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T20:10:42Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo",
+          "title": "Journey drummer Deen Castronovo dies aged 62",
+          "published_at": "2026-12-13T20:10:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-025",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "category": "world",
+      "summary": "The cause of the blast in Bari\u010d, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T20:59:41Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "published_at": "2026-12-13T20:59:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-024",
+      "title": "Business Daily",
+      "category": "technology",
+      "summary": "China bets on robotics and drone taxis as US chip restrictions tighten",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T21:30:00Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8ggx",
+          "title": "Business Daily",
+          "published_at": "2026-12-13T21:30:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-023",
+      "title": "Should India's bank customers be worried about their money?",
+      "category": "business",
+      "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "why_it_matters": null,
+      "published_at": "2026-12-13T23:34:11Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+          "title": "Should India's bank customers be worried about their money?",
+          "published_at": "2026-12-13T23:34:11Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-022",
+      "title": "Should I ask my family to pay towards Christmas dinner?",
+      "category": "technology",
+      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T00:01:45Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
+          "title": "Should I ask my family to pay towards Christmas dinner?",
+          "published_at": "2026-12-14T00:01:45Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-021",
+      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+      "category": "world",
+      "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T00:28:12Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o",
+          "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+          "published_at": "2026-12-14T00:28:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-020",
+      "title": "The Interview",
+      "category": "business",
+      "summary": "Booking.com CEO Glenn Fogel on how rising costs are reshaping international travel.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T00:30:00Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8kmb",
+          "title": "The Interview",
+          "published_at": "2026-12-14T00:30:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-019",
+      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "category": "world",
+      "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T01:08:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o",
+          "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+          "published_at": "2026-12-14T01:08:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-018",
+      "title": "What a \u00a3100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+      "category": "science",
+      "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T01:09:17Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo",
+          "title": "What a \u00a3100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+          "published_at": "2026-12-14T01:09:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-017",
+      "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
+      "category": "world",
+      "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T01:45:17Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo",
+          "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
+          "published_at": "2026-12-14T01:45:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-016",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "category": "technology",
+      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T04:45:19Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "published_at": "2026-12-14T04:45:19Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-015",
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "category": "world",
+      "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T05:17:58Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o",
+          "title": "Trump to host new Israeli PM in Florida next week",
+          "published_at": "2026-12-14T05:17:58Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-014",
+      "title": "Somalia's national airline takes off again after 35 years on the ground",
+      "category": "world",
+      "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T05:18:43Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do",
+          "title": "Somalia's national airline takes off again after 35 years on the ground",
+          "published_at": "2026-12-14T05:18:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-013",
+      "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+      "category": "science",
+      "summary": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T05:59:52Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro",
+          "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+          "published_at": "2026-12-14T05:59:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-012",
+      "title": "Christmas easier for families in need thanks to donations, charity says",
+      "category": "business",
+      "summary": "A charity in Lancashire says they have collected more than 10,000 Christmas donations for children.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T06:22:02Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6p3exg2kqgzo",
+          "title": "Christmas easier for families in need thanks to donations, charity says",
+          "published_at": "2026-12-14T06:22:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-011",
+      "title": "Would you charge guests for a Christmas meal?",
+      "category": "business",
+      "summary": "Hosting friends and family at Christmas can be expensive. We ask Londoners how they split the costs.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T06:25:50Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/c52e8yze8477o",
+          "title": "Would you charge guests for a Christmas meal?",
+          "published_at": "2026-12-14T06:25:50Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-010",
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "category": "india",
+      "summary": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T06:57:45Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo",
+          "title": "Race to find survivors as dozens feared trapped in India coal mine",
+          "published_at": "2026-12-14T06:57:45Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-009",
+      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "category": "india",
+      "summary": "IndiGo said its systems had been restored and operations were returning to normal.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T07:54:07Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o",
+          "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+          "published_at": "2026-12-14T07:54:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-008",
+      "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+      "category": "science",
+      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T08:12:34Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
+          "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+          "published_at": "2026-12-14T08:12:34Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-007",
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "category": "world",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T09:15:49Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo",
+          "title": "Burnham will call out Putin if he joins G20 via video",
+          "published_at": "2026-12-14T09:15:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-006",
+      "title": "Scores killed as earthquake strikes mountainous Chinese region",
+      "category": "world",
+      "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T09:19:52Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo",
+          "title": "Scores killed as earthquake strikes mountainous Chinese region",
+          "published_at": "2026-12-14T09:19:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-005",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "category": "science",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T09:43:56Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "published_at": "2026-12-14T09:43:56Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-004",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "category": "business",
+      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T09:52:15Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+          "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "published_at": "2026-12-14T09:52:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-003",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "category": "world",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T09:52:37Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o",
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "published_at": "2026-12-14T09:52:37Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-002",
+      "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+      "category": "society",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T10:00:36Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o",
+          "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+          "published_at": "2026-12-14T10:00:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261214-001",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "category": "business",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T10:01:31Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "published_at": "2026-12-14T10:01:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 39,
+    "stories_out": 39,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
