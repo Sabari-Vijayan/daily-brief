@@ -1,0 +1,982 @@
+{
+  "edition_date": "2026-12-15",
+  "generated_at": "2026-12-15T16:16:09.732255Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261215-043",
+        "s-20261215-039",
+        "s-20261215-036",
+        "s-20261215-027",
+        "s-20261215-024",
+        "s-20261215-022",
+        "s-20261215-020",
+        "s-20261215-018",
+        "s-20261215-017",
+        "s-20261215-014",
+        "s-20261215-002"
+      ]
+    },
+    {
+      "key": "india",
+      "stories": [
+        "s-20261215-026",
+        "s-20261215-019",
+        "s-20261215-016"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261215-046",
+        "s-20261215-045",
+        "s-20261215-044",
+        "s-20261215-037",
+        "s-20261215-033",
+        "s-20261215-032",
+        "s-20261215-031",
+        "s-20261215-028",
+        "s-20261215-025",
+        "s-20261215-011",
+        "s-20261215-010",
+        "s-20261215-009",
+        "s-20261215-006",
+        "s-20261215-005",
+        "s-20261215-004",
+        "s-20261215-003",
+        "s-20261215-001"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261215-049",
+        "s-20261215-042",
+        "s-20261215-041",
+        "s-20261215-040",
+        "s-20261215-034",
+        "s-20261215-023",
+        "s-20261215-013",
+        "s-20261215-012",
+        "s-20261215-008"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261215-048",
+        "s-20261215-047",
+        "s-20261215-030",
+        "s-20261215-029"
+      ]
+    },
+    {
+      "key": "environment",
+      "stories": [
+        "s-20261215-038",
+        "s-20261215-007"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261215-035",
+        "s-20261215-021",
+        "s-20261215-015"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261215-049",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "category": "technology",
+      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T04:45:19Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+          "title": "Anthropic boss says 'we don't know how' AI models work",
+          "published_at": "2026-12-14T04:45:19Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-048",
+      "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+      "category": "science",
+      "summary": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T05:59:52Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro",
+          "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+          "published_at": "2026-12-14T05:59:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-047",
+      "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+      "category": "science",
+      "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T08:12:34Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o",
+          "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+          "published_at": "2026-12-14T08:12:34Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-046",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "category": "business",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T12:31:22Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o",
+          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+          "published_at": "2026-12-14T12:31:22Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-045",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "category": "business",
+      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T12:53:07Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+          "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+          "published_at": "2026-12-14T12:53:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-044",
+      "title": "What's happening with BP's sell-off in the North Sea?",
+      "category": "business",
+      "summary": "BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T14:38:35Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o",
+          "title": "What's happening with BP's sell-off in the North Sea?",
+          "published_at": "2026-12-14T14:38:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-043",
+      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+      "category": "world",
+      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T14:56:59Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o",
+          "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+          "published_at": "2026-12-14T14:56:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-042",
+      "title": "Trade wars, real wars and the economics of the G20",
+      "category": "technology",
+      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T15:44:55Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o",
+          "title": "Trade wars, real wars and the economics of the G20",
+          "published_at": "2026-12-14T15:44:55Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-041",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "category": "technology",
+      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T15:57:56Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo",
+          "title": "UK must build more data centres to support AI, says ex-PM Blair",
+          "published_at": "2026-12-14T15:57:56Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-040",
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "category": "technology",
+      "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T17:52:09Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o",
+          "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+          "published_at": "2026-12-14T17:52:09Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-039",
+      "title": "Satellite images reveal scale of Serbia blast damage",
+      "category": "world",
+      "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T18:07:22Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o",
+          "title": "Satellite images reveal scale of Serbia blast damage",
+          "published_at": "2026-12-14T18:07:22Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-038",
+      "title": "New environment minister appointed to tackle climate change challenge",
+      "category": "environment",
+      "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T19:30:30Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o",
+          "title": "New environment minister appointed to tackle climate change challenge",
+          "published_at": "2026-12-14T19:30:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-037",
+      "title": "Business Daily",
+      "category": "business",
+      "summary": "Billions are left unspent on gift cards worldwide. But who profits?",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T21:30:00Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8gry",
+          "title": "Business Daily",
+          "published_at": "2026-12-14T21:30:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-036",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "category": "world",
+      "summary": "The annual G20 Summit is taking place at the US president\u2019s South Florida golf resort, Trump National Doral Miami.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T21:38:18Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno",
+          "title": "Diplomacy and Trump branding collide at G20 summit",
+          "published_at": "2026-12-14T21:38:18Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-035",
+      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+      "category": "society",
+      "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
+      "why_it_matters": null,
+      "published_at": "2026-12-14T23:08:01Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo",
+          "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+          "published_at": "2026-12-14T23:08:01Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-034",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "category": "technology",
+      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T00:03:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+          "title": "Will the Nvidia scandal help rival chip makers?",
+          "published_at": "2026-12-15T00:03:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-033",
+      "title": "How India became the world's 'protest capital'",
+      "category": "business",
+      "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T00:31:52Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo",
+          "title": "How India became the world's 'protest capital'",
+          "published_at": "2026-12-15T00:31:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-032",
+      "title": "First major redesign of euro banknotes revealed",
+      "category": "business",
+      "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T02:21:05Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o",
+          "title": "First major redesign of euro banknotes revealed",
+          "published_at": "2026-12-15T02:21:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-031",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "category": "business",
+      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T04:05:57Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
+          "title": "US signs trade deals with Vietnam and India at G20",
+          "published_at": "2026-12-15T04:05:57Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-030",
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "category": "science",
+      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T04:14:31Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
+          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "published_at": "2026-12-15T04:14:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-029",
+      "title": "First area opens in nature reserve expansion project",
+      "category": "science",
+      "summary": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T06:11:26Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko",
+          "title": "First area opens in nature reserve expansion project",
+          "published_at": "2026-12-15T06:11:26Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-028",
+      "title": "'Some of them I do not like': Trump on G20 leaders",
+      "category": "business",
+      "summary": "Donald Trump hosted a banquet and Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T07:42:28Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo",
+          "title": "'Some of them I do not like': Trump on G20 leaders",
+          "published_at": "2026-12-15T07:42:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-027",
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "category": "world",
+      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T07:53:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo",
+          "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+          "published_at": "2026-12-15T07:53:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-026",
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "category": "india",
+      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T07:53:41Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o",
+          "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+          "published_at": "2026-12-15T07:53:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-025",
+      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "category": "business",
+      "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T08:44:20Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go",
+          "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+          "published_at": "2026-12-15T08:44:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-024",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "category": "world",
+      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T08:47:52Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o",
+          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "published_at": "2026-12-15T08:47:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-023",
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "category": "technology",
+      "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T10:00:20Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo",
+          "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+          "published_at": "2026-12-15T10:00:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-022",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "category": "world",
+      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T10:24:52Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "published_at": "2026-12-15T10:24:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-021",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "category": "society",
+      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T11:00:17Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o",
+          "title": "Oklahoma town reels after police force quits following violent traffic stop",
+          "published_at": "2026-12-15T11:00:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-020",
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "category": "world",
+      "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T11:08:09Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo",
+          "title": "US star Dionne Warwick, 86, announces retirement from performing",
+          "published_at": "2026-12-15T11:08:09Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-019",
+      "title": "Massive search operation after mine explosion in West Bengal",
+      "category": "india",
+      "summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T11:15:07Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko",
+          "title": "Massive search operation after mine explosion in West Bengal",
+          "published_at": "2026-12-15T11:15:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-018",
+      "title": "South Africa's poet laureate Wally Serote dies aged 82",
+      "category": "world",
+      "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T11:19:06Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo",
+          "title": "South Africa's poet laureate Wally Serote dies aged 82",
+          "published_at": "2026-12-15T11:19:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-017",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "category": "world",
+      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T11:21:45Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo",
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "published_at": "2026-12-15T11:21:45Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-016",
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "category": "india",
+      "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T11:29:12Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo",
+          "title": "Top court asks for Air India crash report to be submitted confidentially",
+          "published_at": "2026-12-15T11:29:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-015",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "category": "society",
+      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T11:32:52Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
+          "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+          "published_at": "2026-12-15T11:32:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-014",
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "category": "world",
+      "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T12:51:18Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o",
+          "title": "Three people injured after planes clip tails at JFK airport in New York",
+          "published_at": "2026-12-15T12:51:18Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-013",
+      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+      "category": "technology",
+      "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T13:07:23Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o",
+          "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+          "published_at": "2026-12-15T13:07:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-012",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "category": "technology",
+      "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T13:21:46Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o",
+          "title": "Dangerous AI incident could be weeks away, warns PM",
+          "published_at": "2026-12-15T13:21:46Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-011",
+      "title": "UK electric vehicle sales target to be cut by government",
+      "category": "business",
+      "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T13:31:51Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
+          "title": "UK electric vehicle sales target to be cut by government",
+          "published_at": "2026-12-15T13:31:51Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-010",
+      "title": "Water firms to cut bills by \u00a3209m over poor performance, Ofwat says",
+      "category": "business",
+      "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T13:46:54Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo",
+          "title": "Water firms to cut bills by \u00a3209m over poor performance, Ofwat says",
+          "published_at": "2026-12-15T13:46:54Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-009",
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "category": "business",
+      "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around \u00a3829 per mis-sold agreement.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T13:58:14Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
+          "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+          "published_at": "2026-12-15T13:58:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-008",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "category": "technology",
+      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T14:06:38Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
+          "title": "Tesla's self-driving system approved for whole of EU",
+          "published_at": "2026-12-15T14:06:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-007",
+      "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+      "category": "environment",
+      "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T14:10:23Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo",
+          "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+          "published_at": "2026-12-15T14:10:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-006",
+      "title": "Car finance compensation scheme axed - how does it affect you?",
+      "category": "business",
+      "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T14:30:22Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo",
+          "title": "Car finance compensation scheme axed - how does it affect you?",
+          "published_at": "2026-12-15T14:30:22Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-005",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "category": "business",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T15:06:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo",
+          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "published_at": "2026-12-15T15:06:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-004",
+      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under \u00a320",
+      "category": "business",
+      "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T15:14:24Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo",
+          "title": "Meet the supermarket bargain hunters doing Christmas dinner for under \u00a320",
+          "published_at": "2026-12-15T15:14:24Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-003",
+      "title": "Mis-sold car finance scheme scrapped - what happens now?",
+      "category": "business",
+      "summary": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T15:22:51Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/c94gn1206y08o",
+          "title": "Mis-sold car finance scheme scrapped - what happens now?",
+          "published_at": "2026-12-15T15:22:51Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-002",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "category": "world",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T15:28:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "published_at": "2026-12-15T15:28:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261215-001",
+      "title": "Families rethink festive spend as budgets tighten",
+      "category": "business",
+      "summary": "Some businesses in Devon and Cornwall say they are seeing signs of customers tightening their belts.",
+      "why_it_matters": null,
+      "published_at": "2026-12-15T15:59:28Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo",
+          "title": "Families rethink festive spend as budgets tighten",
+          "published_at": "2026-12-15T15:59:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 49,
+    "stories_out": 49,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
