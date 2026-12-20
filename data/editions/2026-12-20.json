@@ -1,0 +1,687 @@
+{
+  "edition_date": "2026-12-20",
+  "generated_at": "2026-12-20T01:28:29.565608Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261220-034",
+        "s-20261220-028",
+        "s-20261220-027",
+        "s-20261220-026",
+        "s-20261220-024",
+        "s-20261220-023",
+        "s-20261220-021",
+        "s-20261220-016",
+        "s-20261220-013",
+        "s-20261220-011",
+        "s-20261220-010",
+        "s-20261220-009",
+        "s-20261220-008",
+        "s-20261220-006",
+        "s-20261220-002",
+        "s-20261220-001"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261220-029",
+        "s-20261220-020",
+        "s-20261220-019",
+        "s-20261220-017",
+        "s-20261220-015"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261220-033",
+        "s-20261220-032",
+        "s-20261220-030",
+        "s-20261220-025",
+        "s-20261220-005",
+        "s-20261220-003"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261220-031",
+        "s-20261220-018",
+        "s-20261220-014",
+        "s-20261220-012",
+        "s-20261220-004"
+      ]
+    },
+    {
+      "key": "environment",
+      "stories": [
+        "s-20261220-022",
+        "s-20261220-007"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261220-034",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "category": "world",
+      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "why_it_matters": null,
+      "published_at": "2026-12-18T14:21:37Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o",
+          "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+          "published_at": "2026-12-18T14:21:37Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-033",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "category": "technology",
+      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-18T15:20:54Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo",
+          "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+          "published_at": "2026-12-18T15:20:54Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-032",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "category": "technology",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "why_it_matters": null,
+      "published_at": "2026-12-18T16:25:48Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "published_at": "2026-12-18T16:25:48Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-031",
+      "title": "At least 21 killed by mudslide in Peruvian Andes",
+      "category": "science",
+      "summary": "Excessive rain exacerbated by El Ni\u00f1o caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "why_it_matters": null,
+      "published_at": "2026-12-18T17:01:26Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+          "title": "At least 21 killed by mudslide in Peruvian Andes",
+          "published_at": "2026-12-18T17:01:26Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-030",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "category": "technology",
+      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-18T18:08:57Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
+          "title": "007 will return - James Bond game sequel revealed to be in the works",
+          "published_at": "2026-12-18T18:08:57Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-029",
+      "title": "Gas bills to rise by \u00a3237 a year from January",
+      "category": "business",
+      "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+      "why_it_matters": null,
+      "published_at": "2026-12-18T21:26:25Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do",
+          "title": "Gas bills to rise by \u00a3237 a year from January",
+          "published_at": "2026-12-18T21:26:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-028",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
+      "category": "world",
+      "summary": "Hong Kong activist Joshua Wong\u2019s letters to friends have become a way to hold onto the city as his world stopped.",
+      "why_it_matters": null,
+      "published_at": "2026-12-18T23:01:59Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
+          "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
+          "published_at": "2026-12-18T23:01:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-027",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+      "category": "world",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T00:12:39Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+          "published_at": "2026-12-19T00:12:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-026",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione\u2019s sentencing",
+      "category": "world",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T00:16:22Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
+          "title": "Emotional testimony and an apology: Inside Luigi Mangione\u2019s sentencing",
+          "published_at": "2026-12-19T00:16:22Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-025",
+      "title": "Tech Now",
+      "category": "technology",
+      "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T01:00:00Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5",
+          "title": "Tech Now",
+          "published_at": "2026-12-19T01:00:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-024",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "category": "world",
+      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T01:13:58Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo",
+          "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+          "published_at": "2026-12-19T01:13:58Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-023",
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "category": "world",
+      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T01:58:10Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo",
+          "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+          "published_at": "2026-12-19T01:58:10Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-022",
+      "title": "Fiji extends state of disaster as El Ni\u00f1o fuels severe drought",
+      "category": "environment",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T04:47:47Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
+          "title": "Fiji extends state of disaster as El Ni\u00f1o fuels severe drought",
+          "published_at": "2026-12-19T04:47:47Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-021",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "category": "world",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T05:13:33Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "published_at": "2026-12-19T05:13:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-020",
+      "title": "What's your total Christmas present spend?",
+      "category": "business",
+      "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T06:39:30Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o",
+          "title": "What's your total Christmas present spend?",
+          "published_at": "2026-12-19T06:39:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-019",
+      "title": "Flat owners complain about 'unfair' service charges",
+      "category": "business",
+      "summary": "Emma Green, 33, says she has been given a backdated bill of more than \u00a34,000.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T07:12:39Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo",
+          "title": "Flat owners complain about 'unfair' service charges",
+          "published_at": "2026-12-19T07:12:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-018",
+      "title": "The growing appeal of a handmade Christmas",
+      "category": "science",
+      "summary": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T07:15:33Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o",
+          "title": "The growing appeal of a handmade Christmas",
+          "published_at": "2026-12-19T07:15:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-017",
+      "title": "Is it still affordable to study in Bristol?",
+      "category": "business",
+      "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T07:20:07Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo",
+          "title": "Is it still affordable to study in Bristol?",
+          "published_at": "2026-12-19T07:20:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-016",
+      "title": "US says thousands of Somali refugees could be deported",
+      "category": "world",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T07:27:23Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
+          "title": "US says thousands of Somali refugees could be deported",
+          "published_at": "2026-12-19T07:27:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-015",
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "category": "business",
+      "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T09:01:46Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo",
+          "title": "Late Christmas shopping surge 'essential' says retail association",
+          "published_at": "2026-12-19T09:01:46Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-014",
+      "title": "Designs sought for new public art trail",
+      "category": "science",
+      "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T11:22:34Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro",
+          "title": "Designs sought for new public art trail",
+          "published_at": "2026-12-19T11:22:34Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-013",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "category": "world",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T12:37:58Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+          "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+          "published_at": "2026-12-19T12:37:58Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-012",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "category": "science",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T13:01:23Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "published_at": "2026-12-19T13:01:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-011",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "category": "world",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T15:59:59Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "published_at": "2026-12-19T15:59:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-010",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "category": "world",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T17:22:40Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "published_at": "2026-12-19T17:22:40Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-009",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "category": "world",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T19:07:20Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+          "published_at": "2026-12-19T19:07:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-008",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "category": "world",
+      "summary": "The US Department of State says it will sell $7.8bn (\u00a36.1bn) in weapons to four allies.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T19:12:38Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "published_at": "2026-12-19T19:12:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-007",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "category": "environment",
+      "summary": "Parts of the country were under drought status for a total of 148 days.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T19:17:14Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o",
+          "title": "Wales' longest drought in 20 years comes to an end",
+          "published_at": "2026-12-19T19:17:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-006",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "category": "world",
+      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T20:38:17Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "published_at": "2026-12-19T20:38:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-005",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "category": "technology",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T23:05:29Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "published_at": "2026-12-19T23:05:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-004",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "category": "science",
+      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T00:17:49Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo",
+          "title": "Discovering birdsong's secret language during my painful year",
+          "published_at": "2026-12-20T00:17:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-003",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "category": "technology",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T00:40:33Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+          "title": "I asked an AI bot to make my phone calls. Here's what happened",
+          "published_at": "2026-12-20T00:40:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-002",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "category": "world",
+      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T00:49:44Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro",
+          "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+          "published_at": "2026-12-20T00:49:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261220-001",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "category": "world",
+      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T01:15:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o",
+          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+          "published_at": "2026-12-20T01:15:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 34,
+    "stories_out": 34,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
