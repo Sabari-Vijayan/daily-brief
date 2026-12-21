@@ -1,0 +1,516 @@
+{
+  "edition_date": "2026-12-21",
+  "generated_at": "2026-12-21T01:34:55.603132Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261221-025",
+        "s-20261221-024",
+        "s-20261221-021",
+        "s-20261221-018",
+        "s-20261221-017",
+        "s-20261221-016",
+        "s-20261221-009",
+        "s-20261221-008",
+        "s-20261221-007",
+        "s-20261221-006",
+        "s-20261221-005",
+        "s-20261221-004",
+        "s-20261221-003",
+        "s-20261221-001"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261221-014",
+        "s-20261221-012",
+        "s-20261221-010"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261221-022",
+        "s-20261221-019",
+        "s-20261221-015"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261221-020",
+        "s-20261221-013",
+        "s-20261221-011",
+        "s-20261221-002"
+      ]
+    },
+    {
+      "key": "environment",
+      "stories": [
+        "s-20261221-023"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261221-025",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "category": "world",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T17:22:40Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "published_at": "2026-12-19T17:22:40Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-024",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "category": "world",
+      "summary": "The US Department of State says it will sell $7.8bn (\u00a36.1bn) in weapons to four allies.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T19:12:38Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "published_at": "2026-12-19T19:12:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-023",
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "category": "environment",
+      "summary": "Parts of the country were under drought status for a total of 148 days.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T19:17:14Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o",
+          "title": "Wales' longest drought in 20 years comes to an end",
+          "published_at": "2026-12-19T19:17:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-022",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "category": "technology",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "why_it_matters": null,
+      "published_at": "2026-12-19T23:05:29Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "published_at": "2026-12-19T23:05:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-021",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "category": "world",
+      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T00:16:54Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o",
+          "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+          "published_at": "2026-12-20T00:16:54Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-020",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "category": "science",
+      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T00:17:49Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo",
+          "title": "Discovering birdsong's secret language during my painful year",
+          "published_at": "2026-12-20T00:17:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-019",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "category": "technology",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T00:40:33Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+          "title": "I asked an AI bot to make my phone calls. Here's what happened",
+          "published_at": "2026-12-20T00:40:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-018",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "category": "world",
+      "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T00:49:44Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro",
+          "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+          "published_at": "2026-12-20T00:49:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-017",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "category": "world",
+      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T01:15:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o",
+          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+          "published_at": "2026-12-20T01:15:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-016",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "category": "world",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T02:00:53Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+          "title": "Serbia seeks international help to investigate factory explosion",
+          "published_at": "2026-12-20T02:00:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-015",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "category": "technology",
+      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T05:26:43Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "published_at": "2026-12-20T05:26:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-014",
+      "title": "The food banks relieving Christmas anxiety",
+      "category": "business",
+      "summary": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T06:47:12Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o",
+          "title": "The food banks relieving Christmas anxiety",
+          "published_at": "2026-12-20T06:47:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-013",
+      "title": "Ancient woodland purchase expands nature reserve",
+      "category": "science",
+      "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T07:05:49Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o",
+          "title": "Ancient woodland purchase expands nature reserve",
+          "published_at": "2026-12-20T07:05:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-012",
+      "title": "BBQ was used to heat home, fire service says",
+      "category": "business",
+      "summary": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T07:40:58Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o",
+          "title": "BBQ was used to heat home, fire service says",
+          "published_at": "2026-12-20T07:40:58Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-011",
+      "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+      "category": "science",
+      "summary": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T09:23:15Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o",
+          "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+          "published_at": "2026-12-20T09:23:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-010",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "category": "business",
+      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T09:37:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+          "title": "Iran bans sale of GTA 6 over violence and nudity",
+          "published_at": "2026-12-20T09:37:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-009",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "category": "world",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T11:14:22Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o",
+          "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+          "published_at": "2026-12-20T11:14:22Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-008",
+      "title": "Jordan executes three men over deadly church shooting",
+      "category": "world",
+      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T11:32:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
+          "title": "Jordan executes three men over deadly church shooting",
+          "published_at": "2026-12-20T11:32:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-007",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "category": "world",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T13:11:23Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
+          "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+          "published_at": "2026-12-20T13:11:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-006",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "category": "world",
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T15:29:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "published_at": "2026-12-20T15:29:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-005",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "category": "world",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T16:23:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "published_at": "2026-12-20T16:23:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-004",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "category": "world",
+      "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T17:12:28Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "published_at": "2026-12-20T17:12:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-003",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "category": "world",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T17:57:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "published_at": "2026-12-20T17:57:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-002",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "category": "science",
+      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T18:20:30Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o",
+          "title": "Storm to cause 'problems with Christmas travel' in the US",
+          "published_at": "2026-12-20T18:20:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261221-001",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "category": "world",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "why_it_matters": null,
+      "published_at": "2026-12-20T22:19:15Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "published_at": "2026-12-20T22:19:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 25,
+    "stories_out": 25,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
