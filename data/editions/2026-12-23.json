@@ -1,0 +1,1002 @@
+{
+  "edition_date": "2026-12-23",
+  "generated_at": "2026-12-23T02:57:26.385693Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261223-049",
+        "s-20261223-047",
+        "s-20261223-041",
+        "s-20261223-037",
+        "s-20261223-030",
+        "s-20261223-023",
+        "s-20261223-022",
+        "s-20261223-015",
+        "s-20261223-014",
+        "s-20261223-013",
+        "s-20261223-010",
+        "s-20261223-009",
+        "s-20261223-007",
+        "s-20261223-002"
+      ]
+    },
+    {
+      "key": "india",
+      "stories": [
+        "s-20261223-032",
+        "s-20261223-024"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261223-042",
+        "s-20261223-039",
+        "s-20261223-038",
+        "s-20261223-034",
+        "s-20261223-029",
+        "s-20261223-028",
+        "s-20261223-025",
+        "s-20261223-019",
+        "s-20261223-017",
+        "s-20261223-008",
+        "s-20261223-005"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261223-050",
+        "s-20261223-046",
+        "s-20261223-044",
+        "s-20261223-043",
+        "s-20261223-020",
+        "s-20261223-016",
+        "s-20261223-006"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261223-001",
+        "s-20261223-048",
+        "s-20261223-045",
+        "s-20261223-040",
+        "s-20261223-036",
+        "s-20261223-033",
+        "s-20261223-031",
+        "s-20261223-027",
+        "s-20261223-026",
+        "s-20261223-021",
+        "s-20261223-012",
+        "s-20261223-011",
+        "s-20261223-004",
+        "s-20261223-003"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261223-035",
+        "s-20261223-018"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261223-001",
+      "title": "SpaceX completes first full recovery of Starship rocket",
+      "category": "science",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "why_it_matters": null,
+      "published_at": "2026-12-23T01:19:18Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo",
+          "title": "SpaceX completes first full recovery of Starship rocket",
+          "published_at": "2026-12-23T01:19:18Z"
+        },
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "published_at": "2026-12-22T20:13:34Z"
+        }
+      ],
+      "importance": 8,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-050",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "category": "technology",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "why_it_matters": null,
+      "published_at": "2026-12-21T15:54:41Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "published_at": "2026-12-21T15:54:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-049",
+      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+      "category": "world",
+      "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+      "why_it_matters": null,
+      "published_at": "2026-12-21T17:38:19Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po",
+          "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+          "published_at": "2026-12-21T17:38:19Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-048",
+      "title": "Winter storm threatens holiday travel in US",
+      "category": "science",
+      "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
+      "why_it_matters": null,
+      "published_at": "2026-12-21T18:03:26Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo",
+          "title": "Winter storm threatens holiday travel in US",
+          "published_at": "2026-12-21T18:03:26Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-047",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "category": "world",
+      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "why_it_matters": null,
+      "published_at": "2026-12-21T18:35:49Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
+          "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+          "published_at": "2026-12-21T18:35:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-046",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "category": "technology",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "why_it_matters": null,
+      "published_at": "2026-12-21T20:46:23Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o",
+          "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+          "published_at": "2026-12-21T20:46:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-045",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "category": "science",
+      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+      "why_it_matters": null,
+      "published_at": "2026-12-21T22:13:31Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo",
+          "title": "SpaceX successfully catches booster after Starship rocket launch",
+          "published_at": "2026-12-21T22:13:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-044",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "category": "technology",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "why_it_matters": null,
+      "published_at": "2026-12-21T22:46:57Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "published_at": "2026-12-21T22:46:57Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-043",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "category": "technology",
+      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "why_it_matters": null,
+      "published_at": "2026-12-21T23:02:47Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
+          "title": "Why Canada is asking citizens to keep cash on hand",
+          "published_at": "2026-12-21T23:02:47Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-042",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "category": "business",
+      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T00:01:13Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko",
+          "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+          "published_at": "2026-12-22T00:01:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-041",
+      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+      "category": "world",
+      "summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T00:34:03Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo",
+          "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+          "published_at": "2026-12-22T00:34:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-040",
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "category": "science",
+      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T01:03:42Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o",
+          "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+          "published_at": "2026-12-22T01:03:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-039",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "category": "business",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T02:55:57Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo",
+          "title": "US passes bill to ban prediction market bets on death and war",
+          "published_at": "2026-12-22T02:55:57Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-038",
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "category": "business",
+      "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T03:30:59Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o",
+          "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+          "published_at": "2026-12-22T03:30:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-037",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "category": "world",
+      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T06:00:17Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo",
+          "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+          "published_at": "2026-12-22T06:00:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-036",
+      "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
+      "category": "science",
+      "summary": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T06:04:16Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o",
+          "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
+          "published_at": "2026-12-22T06:04:16Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-035",
+      "title": "Families to miss out on free Christmas holiday clubs",
+      "category": "society",
+      "summary": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T06:16:27Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo",
+          "title": "Families to miss out on free Christmas holiday clubs",
+          "published_at": "2026-12-22T06:16:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-034",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "category": "business",
+      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T07:28:17Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo",
+          "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+          "published_at": "2026-12-22T07:28:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-033",
+      "title": "Inside the fight to stop Ebola spreading in DR Congo",
+      "category": "science",
+      "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T07:35:32Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no",
+          "title": "Inside the fight to stop Ebola spreading in DR Congo",
+          "published_at": "2026-12-22T07:35:32Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-032",
+      "title": "India bans foreigners from joining anti-government protests",
+      "category": "india",
+      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T07:46:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo",
+          "title": "India bans foreigners from joining anti-government protests",
+          "published_at": "2026-12-22T07:46:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-031",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "category": "science",
+      "summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T08:53:39Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o",
+          "title": "SpaceX successfully catches booster after Starship rocket launch",
+          "published_at": "2026-12-22T08:53:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-030",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "category": "world",
+      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T09:11:43Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo",
+          "title": "Singapore jails man who punched passenger for reclining seat on flight",
+          "published_at": "2026-12-22T09:11:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-029",
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "category": "business",
+      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain \u201cwhy they chose to hide it from the public\u201d.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T10:12:07Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo",
+          "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+          "published_at": "2026-12-22T10:12:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-028",
+      "title": "UK government borrows less than expected in November",
+      "category": "business",
+      "summary": "Official data show the government borrowed \u00a38.7bn last month, while economic growth has been revised down.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T10:32:49Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
+          "title": "UK government borrows less than expected in November",
+          "published_at": "2026-12-22T10:32:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-027",
+      "title": "How to watch the Ursid meteor shower",
+      "category": "science",
+      "summary": "The Ursid meteor shower runs between 17 to 26 December, peaking around 22 December.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T10:47:39Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o",
+          "title": "How to watch the Ursid meteor shower",
+          "published_at": "2026-12-22T10:47:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-026",
+      "title": "'Extraordinary response' as charity raises \u00a313m to save historic estate",
+      "category": "science",
+      "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T11:04:36Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o",
+          "title": "'Extraordinary response' as charity raises \u00a313m to save historic estate",
+          "published_at": "2026-12-22T11:04:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-025",
+      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "category": "business",
+      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T11:56:42Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
+          "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+          "published_at": "2026-12-22T11:56:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-024",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "category": "india",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T12:25:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "published_at": "2026-12-22T12:25:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-023",
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "category": "world",
+      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T12:47:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "published_at": "2026-12-22T12:47:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-022",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "category": "world",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T12:57:35Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
+          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "published_at": "2026-12-22T12:57:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-021",
+      "title": "Christmas Eve supermoon to light up UK night sky",
+      "category": "science",
+      "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T13:08:24Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o",
+          "title": "Christmas Eve supermoon to light up UK night sky",
+          "published_at": "2026-12-22T13:08:24Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-020",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "category": "technology",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T14:38:28Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+          "title": "China and EU criticise US move to restrict AI chip exports",
+          "published_at": "2026-12-22T14:38:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-019",
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "category": "business",
+      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T15:02:11Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
+          "title": "Festive 1p supermarket veg sale causes farmer fury",
+          "published_at": "2026-12-22T15:02:11Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-018",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "category": "society",
+      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T16:41:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo",
+          "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+          "published_at": "2026-12-22T16:41:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-017",
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "category": "business",
+      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T17:11:51Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
+          "title": "Houthis and Yemen government trade blame after strike kills 17",
+          "published_at": "2026-12-22T17:11:51Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-016",
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "category": "technology",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T17:21:29Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
+          "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+          "published_at": "2026-12-22T17:21:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-015",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "category": "world",
+      "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T17:38:10Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
+          "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+          "published_at": "2026-12-22T17:38:10Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-014",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "category": "world",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T17:58:06Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "published_at": "2026-12-22T17:58:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-013",
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "category": "world",
+      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T18:05:19Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o",
+          "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+          "published_at": "2026-12-22T18:05:19Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-012",
+      "title": "At least 23 killed in second deadly mudslide in Peru",
+      "category": "science",
+      "summary": "It comes just five days after at least 25 people were killed in another landslide in the country.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T18:26:43Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
+          "title": "At least 23 killed in second deadly mudslide in Peru",
+          "published_at": "2026-12-22T18:26:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-011",
+      "title": "Severe storm to cause major holiday disruption in the US",
+      "category": "science",
+      "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T19:30:55Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo",
+          "title": "Severe storm to cause major holiday disruption in the US",
+          "published_at": "2026-12-22T19:30:55Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-010",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "category": "world",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T20:04:03Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "published_at": "2026-12-22T20:04:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-009",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "category": "world",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T21:32:03Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "published_at": "2026-12-22T21:32:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-008",
+      "title": "Share Energy set to increase electricity prices by 21%",
+      "category": "business",
+      "summary": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T21:37:36Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo",
+          "title": "Share Energy set to increase electricity prices by 21%",
+          "published_at": "2026-12-22T21:37:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-007",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "category": "world",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T22:17:03Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "published_at": "2026-12-22T22:17:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-006",
+      "title": "Tech Life",
+      "category": "technology",
+      "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+      "why_it_matters": null,
+      "published_at": "2026-12-22T22:30:00Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1",
+          "title": "Tech Life",
+          "published_at": "2026-12-22T22:30:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-005",
+      "title": "Why TV prices are beating inflation",
+      "category": "business",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "why_it_matters": null,
+      "published_at": "2026-12-23T00:01:37Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+          "title": "Why TV prices are beating inflation",
+          "published_at": "2026-12-23T00:01:37Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-004",
+      "title": "Severe weather threatens busy US holiday travel",
+      "category": "science",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "why_it_matters": null,
+      "published_at": "2026-12-23T00:07:08Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o",
+          "title": "Severe weather threatens busy US holiday travel",
+          "published_at": "2026-12-23T00:07:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-003",
+      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+      "category": "science",
+      "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+      "why_it_matters": null,
+      "published_at": "2026-12-23T00:10:34Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo",
+          "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+          "published_at": "2026-12-23T00:10:34Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261223-002",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "category": "world",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "why_it_matters": null,
+      "published_at": "2026-12-23T01:08:35Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "published_at": "2026-12-23T01:08:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 51,
+    "stories_out": 50,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
