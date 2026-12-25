@@ -1,0 +1,844 @@
+{
+  "edition_date": "2026-12-25",
+  "generated_at": "2026-12-25T02:46:56.898069Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261225-041",
+        "s-20261225-039",
+        "s-20261225-029",
+        "s-20261225-028",
+        "s-20261225-026",
+        "s-20261225-020",
+        "s-20261225-017",
+        "s-20261225-016",
+        "s-20261225-015",
+        "s-20261225-012",
+        "s-20261225-011",
+        "s-20261225-009",
+        "s-20261225-004",
+        "s-20261225-002"
+      ]
+    },
+    {
+      "key": "india",
+      "stories": [
+        "s-20261225-040"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261225-042",
+        "s-20261225-034",
+        "s-20261225-032",
+        "s-20261225-027",
+        "s-20261225-025",
+        "s-20261225-021",
+        "s-20261225-019",
+        "s-20261225-018"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261225-023",
+        "s-20261225-013"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261225-038",
+        "s-20261225-035",
+        "s-20261225-031",
+        "s-20261225-030",
+        "s-20261225-024",
+        "s-20261225-022",
+        "s-20261225-014",
+        "s-20261225-010",
+        "s-20261225-008",
+        "s-20261225-007",
+        "s-20261225-006",
+        "s-20261225-005",
+        "s-20261225-003",
+        "s-20261225-001"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261225-037",
+        "s-20261225-036",
+        "s-20261225-033"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261225-042",
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "category": "business",
+      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "why_it_matters": null,
+      "published_at": "2026-12-23T15:14:00Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+          "title": "Pet owners given more information on vet costs as reforms kick in",
+          "published_at": "2026-12-23T15:14:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-041",
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "category": "world",
+      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "why_it_matters": null,
+      "published_at": "2026-12-23T19:55:03Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o",
+          "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+          "published_at": "2026-12-23T19:55:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-040",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "category": "india",
+      "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "why_it_matters": null,
+      "published_at": "2026-12-23T22:54:43Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo",
+          "title": "The doctor taking on India's healthcare giants to save children",
+          "published_at": "2026-12-23T22:54:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-039",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "category": "world",
+      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
+      "why_it_matters": null,
+      "published_at": "2026-12-23T23:00:52Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno",
+          "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+          "published_at": "2026-12-23T23:00:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-038",
+      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+      "category": "science",
+      "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T02:24:17Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo",
+          "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+          "published_at": "2026-12-24T02:24:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-037",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "category": "society",
+      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T03:20:17Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "published_at": "2026-12-24T03:20:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-036",
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "category": "society",
+      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T04:06:39Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
+          "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+          "published_at": "2026-12-24T04:06:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-035",
+      "title": "Beavers return to valley after 500-year absence",
+      "category": "science",
+      "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T06:17:34Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o",
+          "title": "Beavers return to valley after 500-year absence",
+          "published_at": "2026-12-24T06:17:34Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-034",
+      "title": "Almost four out of 10 pints are short measures",
+      "category": "business",
+      "summary": "Some customers were found to be missing out on up to 70p worth of beer per pint, a council says.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T06:25:07Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o",
+          "title": "Almost four out of 10 pints are short measures",
+          "published_at": "2026-12-24T06:25:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-033",
+      "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+      "category": "society",
+      "summary": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T07:51:44Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo",
+          "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+          "published_at": "2026-12-24T07:51:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-032",
+      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+      "category": "business",
+      "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T10:01:04Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
+          "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+          "published_at": "2026-12-24T10:01:04Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-031",
+      "title": "Final supermoon of 2026 lights up sky across Scotland",
+      "category": "science",
+      "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T11:02:29Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o",
+          "title": "Final supermoon of 2026 lights up sky across Scotland",
+          "published_at": "2026-12-24T11:02:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-030",
+      "title": "Christmas supermoon shines in festive skies",
+      "category": "science",
+      "summary": "December's supermoon, known as the Cold Moon, is the biggest of the year and the largest since 2018.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T11:39:33Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do",
+          "title": "Christmas supermoon shines in festive skies",
+          "published_at": "2026-12-24T11:39:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-029",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "category": "world",
+      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T12:35:23Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
+          "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+          "published_at": "2026-12-24T12:35:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-028",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "category": "world",
+      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T12:46:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+          "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+          "published_at": "2026-12-24T12:46:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-027",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "category": "business",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T12:52:12Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "published_at": "2026-12-24T12:52:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-026",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "category": "world",
+      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T13:07:54Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
+          "title": "Peru landslide death toll jumps as rescue efforts continue",
+          "published_at": "2026-12-24T13:07:54Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-025",
+      "title": "Giant airship company goes into administration",
+      "category": "business",
+      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T13:34:28Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
+          "title": "Giant airship company goes into administration",
+          "published_at": "2026-12-24T13:34:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-024",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "category": "science",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T14:22:48Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+          "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+          "published_at": "2026-12-24T14:22:48Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-023",
+      "title": "US and China agree to extend trade truce by six months",
+      "category": "technology",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T14:25:11Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+          "title": "US and China agree to extend trade truce by six months",
+          "published_at": "2026-12-24T14:25:11Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-022",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "category": "science",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T14:53:43Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+          "published_at": "2026-12-24T14:53:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-021",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in \u00a330bn takeover",
+      "category": "business",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T15:28:06Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in \u00a330bn takeover",
+          "published_at": "2026-12-24T15:28:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-020",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "category": "world",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T15:31:12Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "published_at": "2026-12-24T15:31:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-019",
+      "title": "Council seeks to reassure people over bank details request",
+      "category": "business",
+      "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T15:44:29Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o",
+          "title": "Council seeks to reassure people over bank details request",
+          "published_at": "2026-12-24T15:44:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-018",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "category": "business",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T16:40:54Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "published_at": "2026-12-24T16:40:54Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-017",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "category": "world",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T16:58:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+          "title": "Belgium's king uses Christmas message to call for end to political crisis",
+          "published_at": "2026-12-24T16:58:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-016",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "category": "world",
+      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T17:14:35Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "published_at": "2026-12-24T17:14:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-015",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "category": "world",
+      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T17:33:06Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o",
+          "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+          "published_at": "2026-12-24T17:33:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-014",
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "category": "science",
+      "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T18:33:42Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo",
+          "title": "Couple told to move caravan parked outside their flood-wrecked home",
+          "published_at": "2026-12-24T18:33:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-013",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "category": "technology",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T19:16:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "published_at": "2026-12-24T19:16:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-012",
+      "title": "Why talk of US military action against Cuba is growing",
+      "category": "world",
+      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T19:30:36Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
+          "title": "Why talk of US military action against Cuba is growing",
+          "published_at": "2026-12-24T19:30:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-011",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "category": "world",
+      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T19:53:56Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro",
+          "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+          "published_at": "2026-12-24T19:53:56Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-010",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "category": "science",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T20:54:43Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+          "published_at": "2026-12-24T20:54:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-009",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "category": "world",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T20:56:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "published_at": "2026-12-24T20:56:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-008",
+      "title": "BBC Inside Science",
+      "category": "science",
+      "summary": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T21:00:00Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978s",
+          "title": "BBC Inside Science",
+          "published_at": "2026-12-24T21:00:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-007",
+      "title": "Christmas Eve spacewalk crew encounters \u2018repeated problems\u2019 during urgent repair",
+      "category": "science",
+      "summary": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T21:34:42Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego",
+          "title": "Christmas Eve spacewalk crew encounters \u2018repeated problems\u2019 during urgent repair",
+          "published_at": "2026-12-24T21:34:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-006",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "category": "science",
+      "summary": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T22:02:12Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo",
+          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+          "published_at": "2026-12-24T22:02:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-005",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "category": "science",
+      "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T22:54:03Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo",
+          "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+          "published_at": "2026-12-24T22:54:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-004",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "category": "world",
+      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T22:55:49Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
+          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+          "published_at": "2026-12-24T22:55:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-003",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "category": "science",
+      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T23:14:26Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "published_at": "2026-12-24T23:14:26Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-002",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "category": "world",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T23:45:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
+          "title": "Australian mainland set for first white Christmas in 20 years",
+          "published_at": "2026-12-24T23:45:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261225-001",
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "category": "science",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T01:21:15Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "published_at": "2026-12-25T01:21:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 42,
+    "stories_out": 42,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
