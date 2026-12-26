@@ -1,0 +1,655 @@
+{
+  "edition_date": "2026-12-26",
+  "generated_at": "2026-12-26T02:39:50.178082Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261226-030",
+        "s-20261226-027",
+        "s-20261226-026",
+        "s-20261226-023",
+        "s-20261226-022",
+        "s-20261226-018",
+        "s-20261226-016",
+        "s-20261226-015",
+        "s-20261226-014",
+        "s-20261226-013",
+        "s-20261226-005",
+        "s-20261226-001"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261226-031",
+        "s-20261226-029",
+        "s-20261226-028",
+        "s-20261226-011",
+        "s-20261226-007",
+        "s-20261226-006"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261226-024",
+        "s-20261226-002"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261226-008",
+        "s-20261226-032",
+        "s-20261226-025",
+        "s-20261226-021",
+        "s-20261226-020",
+        "s-20261226-019",
+        "s-20261226-017",
+        "s-20261226-012",
+        "s-20261226-010",
+        "s-20261226-009",
+        "s-20261226-003"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261226-004"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261226-008",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "category": "science",
+      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T09:14:22Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o",
+          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+          "published_at": "2026-12-25T09:14:22Z"
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo",
+          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+          "published_at": "2026-12-24T22:02:12Z"
+        }
+      ],
+      "importance": 7,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-032",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "category": "science",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T14:53:43Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+          "published_at": "2026-12-24T14:53:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-031",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in \u00a330bn takeover",
+      "category": "business",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T15:28:06Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in \u00a330bn takeover",
+          "published_at": "2026-12-24T15:28:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-030",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "category": "world",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T15:31:12Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "published_at": "2026-12-24T15:31:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-029",
+      "title": "Council seeks to reassure people over bank details request",
+      "category": "business",
+      "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T15:44:29Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o",
+          "title": "Council seeks to reassure people over bank details request",
+          "published_at": "2026-12-24T15:44:29Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-028",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "category": "business",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T16:40:54Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "published_at": "2026-12-24T16:40:54Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-027",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "category": "world",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T16:58:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+          "title": "Belgium's king uses Christmas message to call for end to political crisis",
+          "published_at": "2026-12-24T16:58:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-026",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "category": "world",
+      "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T17:33:06Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o",
+          "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+          "published_at": "2026-12-24T17:33:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-025",
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "category": "science",
+      "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T18:33:42Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo",
+          "title": "Couple told to move caravan parked outside their flood-wrecked home",
+          "published_at": "2026-12-24T18:33:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-024",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "category": "technology",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T19:16:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
+          "published_at": "2026-12-24T19:16:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-023",
+      "title": "Why talk of US military action against Cuba is growing",
+      "category": "world",
+      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T19:30:36Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
+          "title": "Why talk of US military action against Cuba is growing",
+          "published_at": "2026-12-24T19:30:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-022",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "category": "world",
+      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T19:53:56Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro",
+          "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+          "published_at": "2026-12-24T19:53:56Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-021",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "category": "science",
+      "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T20:54:43Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+          "published_at": "2026-12-24T20:54:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-020",
+      "title": "BBC Inside Science",
+      "category": "science",
+      "summary": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T21:00:00Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978s",
+          "title": "BBC Inside Science",
+          "published_at": "2026-12-24T21:00:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-019",
+      "title": "Christmas Eve spacewalk crew encounters \u2018repeated problems\u2019 during urgent repair",
+      "category": "science",
+      "summary": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T21:34:42Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego",
+          "title": "Christmas Eve spacewalk crew encounters \u2018repeated problems\u2019 during urgent repair",
+          "published_at": "2026-12-24T21:34:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-018",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "category": "world",
+      "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T22:55:49Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
+          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+          "published_at": "2026-12-24T22:55:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-017",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "category": "science",
+      "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T23:14:26Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "published_at": "2026-12-24T23:14:26Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-016",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "category": "world",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "why_it_matters": null,
+      "published_at": "2026-12-24T23:45:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
+          "title": "Australian mainland set for first white Christmas in 20 years",
+          "published_at": "2026-12-24T23:45:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-015",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "category": "world",
+      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T00:02:53Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o",
+          "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+          "published_at": "2026-12-25T00:02:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-014",
+      "title": "The Nairobi roundabout home to 50 churches",
+      "category": "world",
+      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T00:09:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo",
+          "title": "The Nairobi roundabout home to 50 churches",
+          "published_at": "2026-12-25T00:09:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-013",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "category": "world",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T00:22:28Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "published_at": "2026-12-25T00:22:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-012",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "category": "science",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T01:21:15Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "published_at": "2026-12-25T01:21:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-011",
+      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+      "category": "business",
+      "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T07:52:16Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo",
+          "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+          "published_at": "2026-12-25T07:52:16Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-010",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "category": "science",
+      "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T08:19:46Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo",
+          "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+          "published_at": "2026-12-25T08:19:46Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-009",
+      "title": "How the West's new animal arrivals are settling in",
+      "category": "science",
+      "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T08:32:25Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo",
+          "title": "How the West's new animal arrivals are settling in",
+          "published_at": "2026-12-25T08:32:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-007",
+      "title": "China warns of global economic chaos over US chip law",
+      "category": "business",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T14:01:20Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "title": "China warns of global economic chaos over US chip law",
+          "published_at": "2026-12-25T14:01:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-006",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "category": "business",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T14:55:53Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "published_at": "2026-12-25T14:55:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-005",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "category": "world",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T16:09:00Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "published_at": "2026-12-25T16:09:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-004",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "category": "society",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T19:26:38Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "published_at": "2026-12-25T19:26:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-003",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "category": "science",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "why_it_matters": null,
+      "published_at": "2026-12-25T21:15:05Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "published_at": "2026-12-25T21:15:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-002",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "category": "technology",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "why_it_matters": null,
+      "published_at": "2026-12-26T00:15:05Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+          "title": "German voice actors who fear being dubbed out of existence by AI",
+          "published_at": "2026-12-26T00:15:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261226-001",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "category": "world",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "why_it_matters": null,
+      "published_at": "2026-12-26T02:03:46Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "published_at": "2026-12-26T02:03:46Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 33,
+    "stories_out": 32,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
