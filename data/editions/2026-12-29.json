@@ -1,0 +1,470 @@
+{
+  "edition_date": "2026-12-29",
+  "generated_at": "2026-12-29T04:26:04.344931Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261229-022",
+        "s-20261229-018",
+        "s-20261229-017",
+        "s-20261229-015",
+        "s-20261229-012",
+        "s-20261229-009",
+        "s-20261229-008",
+        "s-20261229-006",
+        "s-20261229-005",
+        "s-20261229-003",
+        "s-20261229-001"
+      ]
+    },
+    {
+      "key": "india",
+      "stories": [
+        "s-20261229-016",
+        "s-20261229-004"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261229-021",
+        "s-20261229-010"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261229-013",
+        "s-20261229-011",
+        "s-20261229-002"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261229-020",
+        "s-20261229-019",
+        "s-20261229-007"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261229-014"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261229-020",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "category": "science",
+      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "why_it_matters": null,
+      "published_at": "2026-12-27T21:44:10Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo",
+          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "published_at": "2026-12-27T21:44:10Z"
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
+          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "published_at": "2026-12-27T19:07:14Z"
+        }
+      ],
+      "importance": 7,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-022",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "category": "world",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "why_it_matters": null,
+      "published_at": "2026-12-27T17:51:10Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "published_at": "2026-12-27T17:51:10Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-021",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "category": "business",
+      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "why_it_matters": null,
+      "published_at": "2026-12-27T19:16:26Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "published_at": "2026-12-27T19:16:26Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-019",
+      "title": "US northeast braces for another powerful winter storm",
+      "category": "science",
+      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "why_it_matters": null,
+      "published_at": "2026-12-27T22:04:40Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo",
+          "title": "US northeast braces for another powerful winter storm",
+          "published_at": "2026-12-27T22:04:40Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-018",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "category": "world",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Ni\u00f1o to the heavier precipitation.",
+      "why_it_matters": null,
+      "published_at": "2026-12-27T22:37:54Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+          "published_at": "2026-12-27T22:37:54Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-017",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "category": "world",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "why_it_matters": null,
+      "published_at": "2026-12-27T23:05:52Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "published_at": "2026-12-27T23:05:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-016",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "category": "india",
+      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T00:20:31Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
+          "title": "Indian courts have more than 50 million pending cases - can AI help?",
+          "published_at": "2026-12-28T00:20:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-015",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "category": "world",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T01:13:42Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "published_at": "2026-12-28T01:13:42Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-014",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "category": "society",
+      "summary": "Student List candidate Radomir Sai\u010di\u0107 secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T03:10:33Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "published_at": "2026-12-28T03:10:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-013",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "category": "technology",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T03:37:58Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "published_at": "2026-12-28T03:37:58Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-012",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
+      "category": "world",
+      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T07:15:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+          "title": "Japan executes man who stabbed 19 people to death in a care home",
+          "published_at": "2026-12-28T07:15:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-011",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "category": "technology",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T08:29:23Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "published_at": "2026-12-28T08:29:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-010",
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "category": "business",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T09:25:52Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
+          "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+          "published_at": "2026-12-28T09:25:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-009",
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "category": "world",
+      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T09:35:35Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo",
+          "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+          "published_at": "2026-12-28T09:35:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-008",
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "category": "world",
+      "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T12:07:00Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
+          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+          "published_at": "2026-12-28T12:07:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-007",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "category": "science",
+      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T14:16:14Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo",
+          "title": "'Fireball' meteor shower to end the year and start 2027",
+          "published_at": "2026-12-28T14:16:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-006",
+      "title": "Why has the US launched an attack on Cuba?",
+      "category": "world",
+      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T14:19:07Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo",
+          "title": "Why has the US launched an attack on Cuba?",
+          "published_at": "2026-12-28T14:19:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-005",
+      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+      "category": "world",
+      "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T14:47:15Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o",
+          "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+          "published_at": "2026-12-28T14:47:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-004",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "category": "india",
+      "summary": "Hasina\u2019s failed homecoming exposes India\u2019s risky bet on the Awami League and strains ties with Dhaka.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T00:02:30Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "published_at": "2026-12-29T00:02:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-003",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "category": "world",
+      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T00:08:40Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo",
+          "title": "How Canada is turning its cultural hits into a soft power play",
+          "published_at": "2026-12-29T00:08:40Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-002",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "category": "technology",
+      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T01:44:59Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
+          "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+          "published_at": "2026-12-29T01:44:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261229-001",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "category": "world",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T02:58:07Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "published_at": "2026-12-29T02:58:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 23,
+    "stories_out": 22,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
