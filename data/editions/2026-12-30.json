@@ -1,0 +1,654 @@
+{
+  "edition_date": "2026-12-30",
+  "generated_at": "2026-12-30T03:02:58.126720Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261230-032",
+        "s-20261230-030",
+        "s-20261230-029",
+        "s-20261230-027",
+        "s-20261230-021",
+        "s-20261230-020",
+        "s-20261230-019",
+        "s-20261230-018",
+        "s-20261230-016",
+        "s-20261230-014",
+        "s-20261230-013",
+        "s-20261230-011",
+        "s-20261230-009",
+        "s-20261230-008",
+        "s-20261230-007",
+        "s-20261230-006",
+        "s-20261230-005",
+        "s-20261230-003"
+      ]
+    },
+    {
+      "key": "india",
+      "stories": [
+        "s-20261230-031",
+        "s-20261230-004"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261230-026",
+        "s-20261230-023",
+        "s-20261230-015"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261230-028",
+        "s-20261230-010",
+        "s-20261230-001"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261230-025",
+        "s-20261230-024",
+        "s-20261230-022",
+        "s-20261230-012",
+        "s-20261230-002"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261230-017"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261230-032",
+      "title": "How we got here: 7 moments that explain US-Cuba relations",
+      "category": "world",
+      "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+      "why_it_matters": null,
+      "published_at": "2026-12-28T19:52:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o",
+          "title": "How we got here: 7 moments that explain US-Cuba relations",
+          "published_at": "2026-12-28T19:52:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-031",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "category": "india",
+      "summary": "Hasina\u2019s failed homecoming exposes India\u2019s risky bet on the Awami League and strains ties with Dhaka.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T00:02:30Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "published_at": "2026-12-29T00:02:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-030",
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "category": "world",
+      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T01:01:47Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o",
+          "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+          "published_at": "2026-12-29T01:01:47Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-029",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "category": "world",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T01:41:10Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "published_at": "2026-12-29T01:41:10Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-028",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "category": "technology",
+      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T01:44:59Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno",
+          "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+          "published_at": "2026-12-29T01:44:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-027",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "category": "world",
+      "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T02:49:28Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
+          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "published_at": "2026-12-29T02:49:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-026",
+      "title": "Cost of living increases debt concerns",
+      "category": "business",
+      "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T06:28:44Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo",
+          "title": "Cost of living increases debt concerns",
+          "published_at": "2026-12-29T06:28:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-025",
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "category": "science",
+      "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T06:58:34Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo",
+          "title": "Cushendun teenager joins project to save hometown coastline",
+          "published_at": "2026-12-29T06:58:34Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-024",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "category": "science",
+      "summary": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T07:06:39Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo",
+          "title": "'Fireball' meteor shower to end the year and start 2027",
+          "published_at": "2026-12-29T07:06:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-023",
+      "title": "Man who sofa surfed for two years calls for housing action",
+      "category": "business",
+      "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T07:10:17Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko",
+          "title": "Man who sofa surfed for two years calls for housing action",
+          "published_at": "2026-12-29T07:10:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-022",
+      "title": "Wildlife shelter to honour farmer",
+      "category": "science",
+      "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T08:11:52Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o",
+          "title": "Wildlife shelter to honour farmer",
+          "published_at": "2026-12-29T08:11:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-021",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "category": "world",
+      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T11:19:52Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "published_at": "2026-12-29T11:19:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-020",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "category": "world",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T11:22:35Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "published_at": "2026-12-29T11:22:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-019",
+      "title": "US strike on Havana in maps and images",
+      "category": "world",
+      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T13:34:52Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+          "title": "US strike on Havana in maps and images",
+          "published_at": "2026-12-29T13:34:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-018",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "category": "world",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T13:52:30Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "published_at": "2026-12-29T13:52:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-017",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "category": "society",
+      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T14:27:41Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+          "title": "One dead and five injured after California Sikh temple shooting",
+          "published_at": "2026-12-29T14:27:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-016",
+      "title": "How the rivalry between the US and Cuba began",
+      "category": "world",
+      "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T15:02:48Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
+          "title": "How the rivalry between the US and Cuba began",
+          "published_at": "2026-12-29T15:02:48Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-015",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "category": "business",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T16:18:28Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+          "title": "Discount retailer Poundstretcher on brink of administration",
+          "published_at": "2026-12-29T16:18:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-014",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "category": "world",
+      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T16:44:33Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "published_at": "2026-12-29T16:44:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-013",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "category": "world",
+      "summary": "Kilauea volcano on Hawaii\u2019s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T17:48:33Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo",
+          "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+          "published_at": "2026-12-29T17:48:33Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-012",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "category": "science",
+      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T18:15:14Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o",
+          "title": "Flooding and power outages as storms hit US coasts",
+          "published_at": "2026-12-29T18:15:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-011",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "category": "world",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T19:26:38Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "published_at": "2026-12-29T19:26:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-010",
+      "title": "Tech Life",
+      "category": "technology",
+      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T20:30:00Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2",
+          "title": "Tech Life",
+          "published_at": "2026-12-29T20:30:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-009",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "category": "world",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T21:34:32Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+          "published_at": "2026-12-29T21:34:32Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-008",
+      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "category": "world",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T00:47:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+          "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+          "published_at": "2026-12-30T00:47:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-007",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "category": "world",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T01:03:49Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
+          "title": "The end of the world? Why some experts are worried - and others aren't",
+          "published_at": "2026-12-30T01:03:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-006",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "category": "world",
+      "summary": "UN Secretary General Ant\u00f3nio Guterres accused the US of breaching international law with the strike.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T01:21:28Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "published_at": "2026-12-30T01:21:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-005",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "category": "world",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T01:33:11Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
+          "title": "Cuba backlash puts distance between US and European allies",
+          "published_at": "2026-12-30T01:33:11Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-004",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "category": "india",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T01:40:10Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+          "title": "India's biggest corporate feuds that went public in 2026",
+          "published_at": "2026-12-30T01:40:10Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-003",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "category": "world",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T02:07:07Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+          "published_at": "2026-12-30T02:07:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-002",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "category": "science",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T02:28:36Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+          "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+          "published_at": "2026-12-30T02:28:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261230-001",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "category": "technology",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T02:58:57Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "published_at": "2026-12-30T02:58:57Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 32,
+    "stories_out": 32,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
