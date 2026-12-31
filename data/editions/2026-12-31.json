@@ -1,0 +1,806 @@
+{
+  "edition_date": "2026-12-31",
+  "generated_at": "2026-12-31T03:08:06.487868Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20261231-035",
+        "s-20261231-033",
+        "s-20261231-029",
+        "s-20261231-027",
+        "s-20261231-024",
+        "s-20261231-020",
+        "s-20261231-019",
+        "s-20261231-016",
+        "s-20261231-013",
+        "s-20261231-010",
+        "s-20261231-009",
+        "s-20261231-008",
+        "s-20261231-003"
+      ]
+    },
+    {
+      "key": "india",
+      "stories": [
+        "s-20261231-036",
+        "s-20261231-006"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20261231-040",
+        "s-20261231-037",
+        "s-20261231-031",
+        "s-20261231-015",
+        "s-20261231-005"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20261231-038",
+        "s-20261231-026",
+        "s-20261231-017",
+        "s-20261231-012",
+        "s-20261231-002"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20261231-039",
+        "s-20261231-034",
+        "s-20261231-032",
+        "s-20261231-028",
+        "s-20261231-021",
+        "s-20261231-018",
+        "s-20261231-007",
+        "s-20261231-004",
+        "s-20261231-001"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20261231-030",
+        "s-20261231-025",
+        "s-20261231-023",
+        "s-20261231-022",
+        "s-20261231-014",
+        "s-20261231-011"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20261231-040",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "category": "business",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T16:18:28Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+          "title": "Discount retailer Poundstretcher on brink of administration",
+          "published_at": "2026-12-29T16:18:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-039",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "category": "science",
+      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T18:15:14Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o",
+          "title": "Flooding and power outages as storms hit US coasts",
+          "published_at": "2026-12-29T18:15:14Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-038",
+      "title": "Tech Life",
+      "category": "technology",
+      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+      "why_it_matters": null,
+      "published_at": "2026-12-29T20:30:00Z",
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2",
+          "title": "Tech Life",
+          "published_at": "2026-12-29T20:30:00Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-037",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "category": "business",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T01:03:49Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
+          "title": "The end of the world? Why some experts are worried - and others aren't",
+          "published_at": "2026-12-30T01:03:49Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-036",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "category": "india",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T01:40:10Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+          "title": "India's biggest corporate feuds that went public in 2026",
+          "published_at": "2026-12-30T01:40:10Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-035",
+      "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+      "category": "world",
+      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T03:31:51Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo",
+          "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+          "published_at": "2026-12-30T03:31:51Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-034",
+      "title": "'The space mission that's kept me awake at night'",
+      "category": "science",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T06:05:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
+          "title": "'The space mission that's kept me awake at night'",
+          "published_at": "2026-12-30T06:05:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-033",
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "category": "world",
+      "summary": "Alina Fern\u00e1ndez, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T06:10:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo",
+          "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+          "published_at": "2026-12-30T06:10:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-032",
+      "title": "What is the state of wildlife and nature in the West?",
+      "category": "science",
+      "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T06:20:43Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o",
+          "title": "What is the state of wildlife and nature in the West?",
+          "published_at": "2026-12-30T06:20:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-031",
+      "title": "Young people have 'important part' in politics",
+      "category": "business",
+      "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T06:38:21Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko",
+          "title": "Young people have 'important part' in politics",
+          "published_at": "2026-12-30T06:38:21Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-030",
+      "title": "How raising cows taught city school kids about their food",
+      "category": "society",
+      "summary": "How four city school teenagers raised calves and took them to the abattoir",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T07:25:07Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo",
+          "title": "How raising cows taught city school kids about their food",
+          "published_at": "2026-12-30T07:25:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-029",
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "category": "world",
+      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T08:25:19Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+          "published_at": "2026-12-30T08:25:19Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-028",
+      "title": "New woodland on course for half a million trees",
+      "category": "science",
+      "summary": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T10:19:59Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o",
+          "title": "New woodland on course for half a million trees",
+          "published_at": "2026-12-30T10:19:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-027",
+      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "category": "world",
+      "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T10:28:38Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
+          "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+          "published_at": "2026-12-30T10:28:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-026",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "category": "technology",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T10:47:35Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "published_at": "2026-12-30T10:47:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-025",
+      "title": "Resident investigated after eight killed in German building collapse",
+      "category": "society",
+      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T11:30:30Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+          "title": "Resident investigated after eight killed in German building collapse",
+          "published_at": "2026-12-30T11:30:30Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-024",
+      "title": "What reasons are US leaders giving for Cuba strikes?",
+      "category": "world",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T11:43:44Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+          "title": "What reasons are US leaders giving for Cuba strikes?",
+          "published_at": "2026-12-30T11:43:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-023",
+      "title": "Corsican crime figure shot dead in French Riviera",
+      "category": "society",
+      "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T11:50:23Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo",
+          "title": "Corsican crime figure shot dead in French Riviera",
+          "published_at": "2026-12-30T11:50:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-022",
+      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+      "category": "society",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T11:56:25Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+          "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+          "published_at": "2026-12-30T11:56:25Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-021",
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+      "category": "science",
+      "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T12:01:59Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+          "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+          "published_at": "2026-12-30T12:01:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-020",
+      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "category": "world",
+      "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T12:51:21Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo",
+          "title": "New Dune film to be released in China despite cancellation of premiere",
+          "published_at": "2026-12-30T12:51:21Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-019",
+      "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+      "category": "world",
+      "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T13:02:34Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o",
+          "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+          "published_at": "2026-12-30T13:02:34Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-018",
+      "title": "Butterfly numbers booming in an 'unlikely spot'",
+      "category": "science",
+      "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T14:14:11Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o",
+          "title": "Butterfly numbers booming in an 'unlikely spot'",
+          "published_at": "2026-12-30T14:14:11Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-017",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "category": "technology",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T15:32:19Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "published_at": "2026-12-30T15:32:19Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-016",
+      "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+      "category": "world",
+      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T16:12:12Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+          "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+          "published_at": "2026-12-30T16:12:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-015",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "category": "business",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T16:27:31Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "published_at": "2026-12-30T16:27:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-014",
+      "title": "Car leaves path of destruction in Colorado craft store crash",
+      "category": "society",
+      "summary": "Local police released footage showing the vehicle inside the damaged store.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T17:22:24Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo",
+          "title": "Car leaves path of destruction in Colorado craft store crash",
+          "published_at": "2026-12-30T17:22:24Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-013",
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "category": "world",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T17:50:01Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+          "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+          "published_at": "2026-12-30T17:50:01Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-012",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "category": "technology",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T18:02:06Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "published_at": "2026-12-30T18:02:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-011",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "category": "society",
+      "summary": "The two potential presidential contenders have to balance Trump\u2019s legacy-defining ambitions with a frustrated Republican base.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T18:49:24Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+          "published_at": "2026-12-30T18:49:24Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-010",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "category": "world",
+      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T19:17:46Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
+          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+          "published_at": "2026-12-30T19:17:46Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-009",
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "category": "world",
+      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T19:59:03Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro",
+          "title": "Watch: On the ground in Cuba after US strikes",
+          "published_at": "2026-12-30T19:59:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-008",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "category": "world",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T21:03:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "published_at": "2026-12-30T21:03:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-007",
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "category": "science",
+      "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T21:31:57Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo",
+          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+          "published_at": "2026-12-30T21:31:57Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-006",
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "category": "india",
+      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T23:17:53Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
+          "title": "The 'quiet' Indian films that made a mark in 2026",
+          "published_at": "2026-12-30T23:17:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-005",
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "category": "business",
+      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T00:07:05Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+          "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+          "published_at": "2026-12-31T00:07:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-004",
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "category": "science",
+      "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T00:10:50Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o",
+          "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+          "published_at": "2026-12-31T00:10:50Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-003",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "category": "world",
+      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T01:16:09Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "published_at": "2026-12-31T01:16:09Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-002",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "category": "technology",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T01:52:39Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "published_at": "2026-12-31T01:52:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20261231-001",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "category": "science",
+      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T02:19:56Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "published_at": "2026-12-31T02:19:56Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 40,
+    "stories_out": 40,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
