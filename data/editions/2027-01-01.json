@@ -1,0 +1,1016 @@
+{
+  "edition_date": "2027-01-01",
+  "generated_at": "2027-01-01T03:18:04.537084Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20270101-050",
+        "s-20270101-045",
+        "s-20270101-044",
+        "s-20270101-040",
+        "s-20270101-035",
+        "s-20270101-030",
+        "s-20270101-028",
+        "s-20270101-027",
+        "s-20270101-024",
+        "s-20270101-020",
+        "s-20270101-019",
+        "s-20270101-016",
+        "s-20270101-014",
+        "s-20270101-013",
+        "s-20270101-012",
+        "s-20270101-011",
+        "s-20270101-006"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20270101-049",
+        "s-20270101-042",
+        "s-20270101-033",
+        "s-20270101-032",
+        "s-20270101-031",
+        "s-20270101-025",
+        "s-20270101-022",
+        "s-20270101-010",
+        "s-20270101-009",
+        "s-20270101-008",
+        "s-20270101-005",
+        "s-20270101-004"
+      ]
+    },
+    {
+      "key": "technology",
+      "stories": [
+        "s-20270101-051",
+        "s-20270101-047",
+        "s-20270101-039"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20270101-015",
+        "s-20270101-043",
+        "s-20270101-041",
+        "s-20270101-038",
+        "s-20270101-037",
+        "s-20270101-036",
+        "s-20270101-034",
+        "s-20270101-026",
+        "s-20270101-023",
+        "s-20270101-021",
+        "s-20270101-018",
+        "s-20270101-017",
+        "s-20270101-003",
+        "s-20270101-002",
+        "s-20270101-001"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20270101-048",
+        "s-20270101-046",
+        "s-20270101-029",
+        "s-20270101-007"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20270101-015",
+      "title": "BBC Inside Science",
+      "category": "science",
+      "summary": "What does 2027 have in store for science?",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T21:00:00Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978t",
+          "title": "BBC Inside Science",
+          "published_at": "2026-12-31T21:00:00Z"
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/sounds/play/m0035v13",
+          "title": "BBC Inside Science",
+          "published_at": "2026-12-31T17:00:00Z"
+        }
+      ],
+      "importance": 7,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-051",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "category": "technology",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T15:32:19Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "published_at": "2026-12-30T15:32:19Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-050",
+      "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+      "category": "world",
+      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T16:12:12Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+          "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+          "published_at": "2026-12-30T16:12:12Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-049",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "category": "business",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T16:27:31Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "published_at": "2026-12-30T16:27:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-048",
+      "title": "Car leaves path of destruction in Colorado craft store crash",
+      "category": "society",
+      "summary": "Local police released footage showing the vehicle inside the damaged store.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T17:22:24Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo",
+          "title": "Car leaves path of destruction in Colorado craft store crash",
+          "published_at": "2026-12-30T17:22:24Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-047",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "category": "technology",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T18:02:06Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "published_at": "2026-12-30T18:02:06Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-046",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "category": "society",
+      "summary": "The two potential presidential contenders have to balance Trump\u2019s legacy-defining ambitions with a frustrated Republican base.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T18:49:24Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+          "published_at": "2026-12-30T18:49:24Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-045",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "category": "world",
+      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T19:17:46Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
+          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+          "published_at": "2026-12-30T19:17:46Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-044",
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "category": "world",
+      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T19:59:03Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro",
+          "title": "Watch: On the ground in Cuba after US strikes",
+          "published_at": "2026-12-30T19:59:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-043",
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "category": "science",
+      "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+      "why_it_matters": null,
+      "published_at": "2026-12-30T21:31:57Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo",
+          "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+          "published_at": "2026-12-30T21:31:57Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-042",
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "category": "business",
+      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T00:07:05Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+          "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+          "published_at": "2026-12-31T00:07:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-041",
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "category": "science",
+      "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T00:10:50Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o",
+          "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+          "published_at": "2026-12-31T00:10:50Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-040",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "category": "world",
+      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T01:16:09Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "published_at": "2026-12-31T01:16:09Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-039",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "category": "technology",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T01:52:39Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+          "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+          "published_at": "2026-12-31T01:52:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-038",
+      "title": "How heatwaves are causing mass fish deaths",
+      "category": "science",
+      "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T06:10:39Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo",
+          "title": "How heatwaves are causing mass fish deaths",
+          "published_at": "2026-12-31T06:10:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-037",
+      "title": "What hit the headlines in Sussex this year?",
+      "category": "science",
+      "summary": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T06:13:34Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo",
+          "title": "What hit the headlines in Sussex this year?",
+          "published_at": "2026-12-31T06:13:34Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-036",
+      "title": "Astronaut wants to inspire more girls into space",
+      "category": "science",
+      "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T06:14:43Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo",
+          "title": "Astronaut wants to inspire more girls into space",
+          "published_at": "2026-12-31T06:14:43Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-035",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "category": "world",
+      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T06:48:52Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo",
+          "title": "Former Liberia vice-president ordered back to prison over drug charges",
+          "published_at": "2026-12-31T06:48:52Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-034",
+      "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+      "category": "science",
+      "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T06:52:41Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o",
+          "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+          "published_at": "2026-12-31T06:52:41Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-033",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "category": "business",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T07:20:23Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "published_at": "2026-12-31T07:20:23Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-032",
+      "title": "Bet365 boss gets \u00a3276m payout but profits fall",
+      "category": "business",
+      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T08:11:04Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo",
+          "title": "Bet365 boss gets \u00a3276m payout but profits fall",
+          "published_at": "2026-12-31T08:11:04Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-031",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "category": "business",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T09:21:59Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
+          "title": "Household energy bills forecast to fall in spring - but by just 1%",
+          "published_at": "2026-12-31T09:21:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-030",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "category": "world",
+      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T10:11:44Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
+          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+          "published_at": "2026-12-31T10:11:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-029",
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "category": "society",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T10:26:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+          "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+          "published_at": "2026-12-31T10:26:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-028",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "category": "world",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T10:52:37Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "published_at": "2026-12-31T10:52:37Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-027",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "category": "world",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T11:08:35Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+          "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+          "published_at": "2026-12-31T11:08:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-026",
+      "title": "Yellow weather warning for icy surfaces across NI on NYE",
+      "category": "science",
+      "summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T11:20:21Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo",
+          "title": "Yellow weather warning for icy surfaces across NI on NYE",
+          "published_at": "2026-12-31T11:20:21Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-025",
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "category": "business",
+      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T12:06:55Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cvj66889373do",
+          "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+          "published_at": "2026-12-31T12:06:55Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-024",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "category": "world",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T12:33:17Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "published_at": "2026-12-31T12:33:17Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-023",
+      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+      "category": "science",
+      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T12:34:04Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+          "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+          "published_at": "2026-12-31T12:34:04Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-022",
+      "title": "Why has the US banned Chinese cars?",
+      "category": "business",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T15:16:36Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+          "title": "Why has the US banned Chinese cars?",
+          "published_at": "2026-12-31T15:16:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-021",
+      "title": "Wildcats breed in England for first time in a century",
+      "category": "science",
+      "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T16:30:59Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo",
+          "title": "Wildcats breed in England for first time in a century",
+          "published_at": "2026-12-31T16:30:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-020",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "category": "world",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T17:09:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
+          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+          "published_at": "2026-12-31T17:09:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-019",
+      "title": "'This is no way to live': Cubans call for change after US strikes",
+      "category": "world",
+      "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T17:51:20Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo",
+          "title": "'This is no way to live': Cubans call for change after US strikes",
+          "published_at": "2026-12-31T17:51:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-018",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "category": "science",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T17:53:40Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "published_at": "2026-12-31T17:53:40Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-017",
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "category": "science",
+      "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T19:11:20Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o",
+          "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+          "published_at": "2026-12-31T19:11:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-016",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "category": "world",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T20:15:31Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "published_at": "2026-12-31T20:15:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-014",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "category": "world",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T21:09:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "published_at": "2026-12-31T21:09:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-013",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "category": "world",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T21:12:28Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "published_at": "2026-12-31T21:12:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-012",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "category": "world",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T21:46:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+          "title": "Trump says US working to get stranded Americans out of Cuba",
+          "published_at": "2026-12-31T21:46:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-011",
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "category": "world",
+      "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T22:01:34Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
+          "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+          "published_at": "2026-12-31T22:01:34Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-010",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "category": "business",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T23:49:15Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "published_at": "2026-12-31T23:49:15Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-009",
+      "title": "Energy bills rise for millions as new price cap kicks in",
+      "category": "business",
+      "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off \u00a3100 payment.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T00:03:35Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+          "title": "Energy bills rise for millions as new price cap kicks in",
+          "published_at": "2027-01-01T00:03:35Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-008",
+      "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+      "category": "business",
+      "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T00:15:13Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
+          "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+          "published_at": "2027-01-01T00:15:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-007",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "category": "society",
+      "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T00:38:44Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
+          "title": "South Africans turn to drones to help tackle sky-high crime rate",
+          "published_at": "2027-01-01T00:38:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-006",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "category": "world",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T01:08:55Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "published_at": "2027-01-01T01:08:55Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-005",
+      "title": "Four things to consider as energy prices soar",
+      "category": "business",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T01:34:37Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+          "title": "Four things to consider as energy prices soar",
+          "published_at": "2027-01-01T01:34:37Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-004",
+      "title": "Will I get the \u00a3100 energy payment and when will I receive it?",
+      "category": "business",
+      "summary": "Here is what you need to know about the payment that millions will receive from January.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T01:36:19Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o",
+          "title": "Will I get the \u00a3100 energy payment and when will I receive it?",
+          "published_at": "2027-01-01T01:36:19Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-003",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "category": "science",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T01:43:18Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+          "title": "At least 60 dead after avalanche buries Kashmir village",
+          "published_at": "2027-01-01T01:43:18Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-002",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "category": "science",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T02:43:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "published_at": "2027-01-01T02:43:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270101-001",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "category": "science",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T02:52:11Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+          "published_at": "2027-01-01T02:52:11Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 52,
+    "stories_out": 51,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
