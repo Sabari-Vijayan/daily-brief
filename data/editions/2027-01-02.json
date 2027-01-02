@@ -1,0 +1,775 @@
+{
+  "edition_date": "2027-01-02",
+  "generated_at": "2027-01-02T02:56:44.101897Z",
+  "model": null,
+  "sections": [
+    {
+      "key": "world",
+      "stories": [
+        "s-20270102-036",
+        "s-20270102-035",
+        "s-20270102-033",
+        "s-20270102-031",
+        "s-20270102-030",
+        "s-20270102-029",
+        "s-20270102-027",
+        "s-20270102-017",
+        "s-20270102-016",
+        "s-20270102-015",
+        "s-20270102-014",
+        "s-20270102-013",
+        "s-20270102-010",
+        "s-20270102-008",
+        "s-20270102-007",
+        "s-20270102-005",
+        "s-20270102-003"
+      ]
+    },
+    {
+      "key": "india",
+      "stories": [
+        "s-20270102-009",
+        "s-20270102-004"
+      ]
+    },
+    {
+      "key": "business",
+      "stories": [
+        "s-20270102-038",
+        "s-20270102-025",
+        "s-20270102-024",
+        "s-20270102-022",
+        "s-20270102-020",
+        "s-20270102-019"
+      ]
+    },
+    {
+      "key": "science",
+      "stories": [
+        "s-20270102-032",
+        "s-20270102-002",
+        "s-20270102-037",
+        "s-20270102-034",
+        "s-20270102-026",
+        "s-20270102-023",
+        "s-20270102-021",
+        "s-20270102-018",
+        "s-20270102-012",
+        "s-20270102-011",
+        "s-20270102-006",
+        "s-20270102-001"
+      ]
+    },
+    {
+      "key": "society",
+      "stories": [
+        "s-20270102-028"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s-20270102-032",
+      "title": "BBC Inside Science",
+      "category": "science",
+      "summary": "What does 2027 have in store for science?",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T21:00:00Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978t",
+          "title": "BBC Inside Science",
+          "published_at": "2026-12-31T21:00:00Z"
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/sounds/play/m0035v13",
+          "title": "BBC Inside Science",
+          "published_at": "2026-12-31T17:00:00Z"
+        }
+      ],
+      "importance": 7,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-002",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "category": "science",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "why_it_matters": null,
+      "published_at": "2027-01-02T00:36:58Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+          "title": "Storm Eric brings snow and ice for parts of the UK",
+          "published_at": "2027-01-02T00:36:58Z"
+        },
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+          "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+          "published_at": "2027-01-01T15:42:07Z"
+        }
+      ],
+      "importance": 7,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-038",
+      "title": "Why has the US banned Chinese cars?",
+      "category": "business",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T15:16:36Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+          "title": "Why has the US banned Chinese cars?",
+          "published_at": "2026-12-31T15:16:36Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-037",
+      "title": "Wildcats breed in England for first time in a century",
+      "category": "science",
+      "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T16:30:59Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo",
+          "title": "Wildcats breed in England for first time in a century",
+          "published_at": "2026-12-31T16:30:59Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-036",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "category": "world",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T17:09:13Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
+          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+          "published_at": "2026-12-31T17:09:13Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-035",
+      "title": "'This is no way to live': Cubans call for change after US strikes",
+      "category": "world",
+      "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T17:51:20Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo",
+          "title": "'This is no way to live': Cubans call for change after US strikes",
+          "published_at": "2026-12-31T17:51:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-034",
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "category": "science",
+      "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T19:11:20Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o",
+          "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+          "published_at": "2026-12-31T19:11:20Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-033",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "category": "world",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T20:15:31Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "published_at": "2026-12-31T20:15:31Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-031",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "category": "world",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T21:09:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "published_at": "2026-12-31T21:09:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-030",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "category": "world",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T21:12:28Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "published_at": "2026-12-31T21:12:28Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-029",
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "category": "world",
+      "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+      "why_it_matters": null,
+      "published_at": "2026-12-31T22:01:34Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
+          "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+          "published_at": "2026-12-31T22:01:34Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-028",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "category": "society",
+      "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T00:38:44Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
+          "title": "South Africans turn to drones to help tackle sky-high crime rate",
+          "published_at": "2027-01-01T00:38:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-027",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "category": "world",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T01:08:55Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+          "published_at": "2027-01-01T01:08:55Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-026",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "category": "science",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T02:43:08Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "published_at": "2027-01-01T02:43:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-025",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "category": "business",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T04:10:27Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "published_at": "2027-01-01T04:10:27Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-024",
+      "title": "Could you be entitled to a \u00a3100 energy payment?",
+      "category": "business",
+      "summary": "Up to 20 million households in England will get a \u00a3100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T06:18:08Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo",
+          "title": "Could you be entitled to a \u00a3100 energy payment?",
+          "published_at": "2027-01-01T06:18:08Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-023",
+      "title": "Meteor shower to light up sky",
+      "category": "science",
+      "summary": "Meteor shower lights up sky",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T06:39:03Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o",
+          "title": "Meteor shower to light up sky",
+          "published_at": "2027-01-01T06:39:03Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-022",
+      "title": "Why it's getting easier to end your subscriptions",
+      "category": "business",
+      "summary": "Why it's getting easier to end your subscriptions",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T06:41:47Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo",
+          "title": "Why it's getting easier to end your subscriptions",
+          "published_at": "2027-01-01T06:41:47Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-021",
+      "title": "Trust hopes to return wild beavers to county in 2027",
+      "category": "science",
+      "summary": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T07:14:50Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o",
+          "title": "Trust hopes to return wild beavers to county in 2027",
+          "published_at": "2027-01-01T07:14:50Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-020",
+      "title": "It's now easier to end a subscription - here's how to do it",
+      "category": "business",
+      "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T08:59:50Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
+          "title": "It's now easier to end a subscription - here's how to do it",
+          "published_at": "2027-01-01T08:59:50Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-019",
+      "title": "Energy bills are soaring - here are four things you can do",
+      "category": "business",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T09:15:44Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+          "title": "Energy bills are soaring - here are four things you can do",
+          "published_at": "2027-01-01T09:15:44Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-018",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "category": "science",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a \u00a3100 payment.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T10:43:50Z",
+      "sources": [
+        {
+          "name": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+          "title": "Energy bills rise for millions as price cap jumps by 26%",
+          "published_at": "2027-01-01T10:43:50Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-017",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "category": "world",
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T11:47:07Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
+          "title": "In pictures: World rings in new year with spectacular celebrations",
+          "published_at": "2027-01-01T11:47:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-016",
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "category": "world",
+      "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T12:16:53Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o",
+          "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+          "published_at": "2027-01-01T12:16:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-015",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "category": "world",
+      "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T14:39:55Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o",
+          "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+          "published_at": "2027-01-01T14:39:55Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-014",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "category": "world",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T15:21:46Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
+          "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+          "published_at": "2027-01-01T15:21:46Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-013",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "category": "world",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T17:12:38Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
+          "title": "Inside Havana shipyard targeted by US strikes",
+          "published_at": "2027-01-01T17:12:38Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-012",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "category": "science",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T17:37:50Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "published_at": "2027-01-01T17:37:50Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-011",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "category": "science",
+      "summary": "Search and rescue operations are taking place after avalanches struck a valley.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T17:44:05Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "published_at": "2027-01-01T17:44:05Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-010",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "category": "world",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T18:18:02Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "published_at": "2027-01-01T18:18:02Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-009",
+      "title": "Kashmir avalanches kill at least 72 people",
+      "category": "india",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T18:29:39Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+          "title": "Kashmir avalanches kill at least 72 people",
+          "published_at": "2027-01-01T18:29:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-008",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "category": "world",
+      "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T19:52:32Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
+          "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+          "published_at": "2027-01-01T19:52:32Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-007",
+      "title": "Truck explosion in New York City injures eight people",
+      "category": "world",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T20:38:39Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+          "title": "Truck explosion in New York City injures eight people",
+          "published_at": "2027-01-01T20:38:39Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-006",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "category": "science",
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T21:48:47Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+          "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+          "published_at": "2027-01-01T21:48:47Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-005",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "category": "world",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T22:20:53Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "published_at": "2027-01-01T22:20:53Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-004",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "category": "india",
+      "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T22:23:24Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
+          "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+          "published_at": "2027-01-01T22:23:24Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-003",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "category": "world",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "why_it_matters": null,
+      "published_at": "2027-01-01T23:42:46Z",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "published_at": "2027-01-01T23:42:46Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    },
+    {
+      "id": "s-20270102-001",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+      "category": "science",
+      "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+      "why_it_matters": null,
+      "published_at": "2027-01-02T01:17:07Z",
+      "sources": [
+        {
+          "name": "BBC Science",
+          "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo",
+          "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+          "published_at": "2027-01-02T01:17:07Z"
+        }
+      ],
+      "importance": 6,
+      "summary_mode": "extractive"
+    }
+  ],
+  "stats": {
+    "articles_in": 40,
+    "stories_out": 38,
+    "feeds_failed": [],
+    "summary_mode": "extractive",
+    "ai_calls": 0
+  }
+}
